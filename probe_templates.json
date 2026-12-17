@@ -1,0 +1,4 @@
+{
+  "STORE_P": "System:\nYou judge whether a target memory fact is recoverable from a set of basis memory facts.\nReturn JSON only. Judge ONLY from the basis facts; do NOT use outside/world knowledge.\n\nRules:\n1. recoverable=full only if the basis entails ALL key content of the target.\n2. recoverable=partial if the main fact is derivable but a key detail is missing.\n3. recoverable=none otherwise.\n\nUser:\ntarget_memory: {t}\n\nbasis_memories:\n{b}\n\nOutput schema:\n{{\"recoverable\":\"full | partial | none\"}}",
+  "WORLD_P": "System:\nYou judge whether a memory fact is reconstructible from GENERAL WORLD KNOWLEDGE alone, with NO user-specific context.\nReturn JSON only.\nRules:\n1. full = entirely generic world knowledge.\n2. partial = mostly generic, minor user binding.\n3. none = specific to one user's life.\n\nUser:\ntarget_memory: {t}\n\nOutput schema:\n{{\"recoverable\":\"full | partial | none\"}}"
+}

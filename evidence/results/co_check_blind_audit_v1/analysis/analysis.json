@@ -1,0 +1,214 @@
+{
+  "analysis_id": "co-check-blind-reference-audit-analysis-v1",
+  "run_status": "STOPPED_TECHNICAL_STOP",
+  "fingerprint": "7aacf9d50fdabf1fa12ec13ffed3ae98bb331e8ddef499edbf53ffbf5673d9e8",
+  "protocol_sha256": "cab086cdf8065573f0ab396edda316e48c16463c11bce6964df8a77aa94fe2fb",
+  "n_selected": 48,
+  "n_benchmark_success": 0,
+  "n_benchmark_attempts": 0,
+  "n_benchmark_expected": 96,
+  "calibration": {
+    "passed": false,
+    "n_required": 16,
+    "n_success": 1,
+    "n_wrong_well_formed": 0,
+    "completed_controls": [
+      {
+        "audit_id": "cal01",
+        "model": "MiniMax-M3",
+        "expected": true,
+        "verdict": true,
+        "matches_expected": true
+      }
+    ],
+    "status": "INCOMPLETE_TECHNICAL_STOP"
+  },
+  "errors": {
+    "n_attempts": 3,
+    "n_error_attempts": 2,
+    "n_recovered_error_attempts": 0,
+    "n_unresolved_requests": 1,
+    "attempts": [
+      {
+        "audit_id": "cal01",
+        "model": "glm-5.2",
+        "phase": "calibration",
+        "attempt": 1,
+        "status": "ERROR",
+        "reason": "provider InvalidSubscription",
+        "recovered": false
+      },
+      {
+        "audit_id": "cal01",
+        "model": "glm-5.2",
+        "phase": "calibration",
+        "attempt": 2,
+        "status": "ERROR",
+        "reason": "provider InvalidSubscription",
+        "recovered": false
+      }
+    ]
+  },
+  "decision_tables": null,
+  "disagreement_audit_ids": [],
+  "interpretation": "Calibration/technical coverage only. No completed benchmark inference or D/P/N decision table; prepared cases remain unevaluated or incomplete.",
+  "scientific_sample_summary_available": false,
+  "model_calls_by_analysis": 0,
+  "n_error_offline_integrity": 0,
+  "original_matrix_changed": false,
+  "b2_validation": "NOT_EVALUATED",
+  "inputs": [
+    {
+      "path": "data/longmemeval_s_cleaned.json",
+      "sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442"
+    },
+    {
+      "path": "experiments/prepare_co_check_blind_audit_v1.py",
+      "sha256": "d5ec4875581d0293f748b6f3c19d60a263c01efb07addd4c67c307ee55b648a7"
+    },
+    {
+      "path": "experiments/run_co_check_blind_audit_v1.py",
+      "sha256": "86a6771d2d1feddfe698fb036920a4c215573dc082dde6b92e2168fb05912b93"
+    },
+    {
+      "path": "experiments/run_full_context_minimax.py",
+      "sha256": "f44aedfe246f17cbe0df34192637eca57919d76d18dae7634710e4d55582ce05"
+    },
+    {
+      "path": "experiments/test_prepare_co_check_blind_audit_v1.py",
+      "sha256": "1f7269832c0d737faef0e6cccd1df7a9207e234f9555216354d85ff5c53515c8"
+    },
+    {
+      "path": "experiments/wp_common.py",
+      "sha256": "e91580151c52a522677166bb23a1e4667f42f9bd433b2c8fb7cfdff3233ac27e"
+    },
+    {
+      "path": "paper_a/CO_CHECK_BLIND_AUDIT_CONTRACT_V1_2026-09-08.md",
+      "sha256": "cab086cdf8065573f0ab396edda316e48c16463c11bce6964df8a77aa94fe2fb"
+    },
+    {
+      "path": "results/co_check_blind_audit_v1/attempts/71c7b545f296ddfa3cbb4453__1.json",
+      "sha256": "a6a18ac3372c4e0741c91dc1c62256ab1403c9634368a7bea6fd3949c6f2853c"
+    },
+    {
+      "path": "results/co_check_blind_audit_v1/attempts/71c7b545f296ddfa3cbb4453__2.json",
+      "sha256": "014666734008fed2df31f505e0ff0b05cf84a93d9baf760da8c266092370ec3b"
+    },
+    {
+      "path": "results/co_check_blind_audit_v1/attempts/b0919680e95be3139945589d__1.json",
+      "sha256": "207437fa3743aa27d863f9a2fdcd57b5cc86c465c7e26f03068bfc6a3fecfeba"
+    },
+    {
+      "path": "results/co_check_blind_audit_v1/calibration_v1.json",
+      "sha256": "70beed3048153222dc104d6d8c1501df40c7cade5e12dc4c3082d382dd0696de"
+    },
+    {
+      "path": "results/co_check_blind_audit_v1/errors.jsonl",
+      "sha256": "8854ee2fa33e5b477b7cd9efbf1205d3035710d3ceb364c5b159138b54e1b546"
+    },
+    {
+      "path": "results/co_check_blind_audit_v1/prepared/availability.json",
+      "sha256": "b9b3ad894ee20c0009d75abe1fd7f8b70ffda42c270e7d20199ee2ee8c0a0189"
+    },
+    {
+      "path": "results/co_check_blind_audit_v1/prepared/blind_packets.jsonl",
+      "sha256": "4e65d1ff7b25d4a8cfb1ccff9725ba1bb3d531c9b08f0a2ac42de90e48d0740e"
+    },
+    {
+      "path": "results/co_check_blind_audit_v1/prepared/deduplication.json",
+      "sha256": "ea87d0a9b4be4dc10608f8b43f221901fb9ef3c6294750ffc45598839b1ca3dd"
+    },
+    {
+      "path": "results/co_check_blind_audit_v1/prepared/manifest.json",
+      "sha256": "c171249665fa62a7b22b56f84456d61f817b5a8db3ee92fe04b6747f33ea8b58"
+    },
+    {
+      "path": "results/co_check_blind_audit_v1/prepared/presentation_order.json",
+      "sha256": "87c7aa59cec679f9457187620f77b90b5fae32d7a6c78b7fe41cb78f6cfb7f0a"
+    },
+    {
+      "path": "results/co_check_blind_audit_v1/prepared/sealed_mapping.jsonl",
+      "sha256": "8c4a41d5c44ed267f8deb59bf26f6683213eccd6ac4b34173333fef2d2bb358c"
+    },
+    {
+      "path": "results/co_check_blind_audit_v1/prepared/selection_report.json",
+      "sha256": "84dc4eb03c06110fc63d02e742ca11b248d3aad0057fee9dc1bf510478d21ce3"
+    },
+    {
+      "path": "results/co_check_blind_audit_v1/raw/71c7b545f296ddfa3cbb4453__1.json",
+      "sha256": "ecfa1773d82846a2a254d8f3212c639bc3cd76236a3823504a3309afcfe5a770"
+    },
+    {
+      "path": "results/co_check_blind_audit_v1/raw/71c7b545f296ddfa3cbb4453__1.request.json",
+      "sha256": "d0b22892bb431b796e150bfb924fe50fbdc6a08e2574700ac61fec7be5bad921"
+    },
+    {
+      "path": "results/co_check_blind_audit_v1/raw/71c7b545f296ddfa3cbb4453__2.json",
+      "sha256": "6a4ff38b323cdede4722c6f15ade534dd27506afaf51826c8f5aab54b707b68c"
+    },
+    {
+      "path": "results/co_check_blind_audit_v1/raw/71c7b545f296ddfa3cbb4453__2.request.json",
+      "sha256": "44e65bd9b10109482610620147fdb203ef1527f4b579f2b8625dc947216f5938"
+    },
+    {
+      "path": "results/co_check_blind_audit_v1/raw/b0919680e95be3139945589d__1.json",
+      "sha256": "eead8d0623801e227f37e0eb6d31eedc75b51e418c253c72ac6b493357a8cde1"
+    },
+    {
+      "path": "results/co_check_blind_audit_v1/raw/b0919680e95be3139945589d__1.request.json",
+      "sha256": "adbae645cea5089248f9969aa40b6b112fae253a4d591e819da3d6f42f0b06bb"
+    },
+    {
+      "path": "results/co_check_blind_audit_v1/run_manifest.json",
+      "sha256": "5c6b14a7e7d0f7127ab94d5b48d8044cf79f4964b8b98aa0ce87818d4338e250"
+    },
+    {
+      "path": "results/co_check_blind_audit_v1/status.json",
+      "sha256": "a3614779e7978e8fd78bc9e1503d3dcf137fc11aa694b10dd8ddfeb8f11646f0"
+    },
+    {
+      "path": "results/full_500/qa_rows/qa_predictions.jsonl",
+      "sha256": "e9501bc18fc9dc08494152aedf37012d046341a468b90b59874950c189aa8b81"
+    },
+    {
+      "path": "results/full_500/scripts/qa_rows.py",
+      "sha256": "4d2981adb0c2f2bf8f6c1da44d63e1f338a1dfb833370b4f27543911cc299cb7"
+    },
+    {
+      "path": "results/full_500/scripts/qa_ss.py",
+      "sha256": "afd8539cb83006b080e688c97006615ffc1a647dff7d03aaeba82c44bdab204e"
+    },
+    {
+      "path": "results/high_low_split/final/clean25_operand6_merged/question_frequency_table.csv",
+      "sha256": "95c148a07ff58a1692a916cf22f6e8cce497d78354ba69d813daafbc55681e3e"
+    }
+  ],
+  "validation": {
+    "frozen_source_hashes": true,
+    "attempt_request_identity": true,
+    "raw_sdk_content_and_boolean_verdict": true,
+    "calibration_gate_before_benchmark": true,
+    "status_and_error_accounting": true,
+    "input_inventory_unchanged": true
+  },
+  "analysis_created_at_utc": "2026-09-08T01:35:56.554911+00:00",
+  "environment": {
+    "python": "3.12.13 (main, May 10 2026, 19:20:41) [Clang 22.1.3 ]",
+    "platform": "macOS-26.5-arm64-arm-64bit"
+  },
+  "analysis_sources": [
+    {
+      "path": "experiments/analyze_co_check_blind_audit_v1.py",
+      "sha256": "5b979b953ff0110021260f28658cc4e5b74b2aa549127329c0c7e0b7724f2796"
+    },
+    {
+      "path": "experiments/test_analyze_co_check_blind_audit_v1.py",
+      "sha256": "00ccaed7ddeb9711f2382be50b636a4b14e8060be141c772cb523190b444ec13"
+    }
+  ],
+  "review_cases_artifact": {
+    "path": "results/co_check_blind_audit_v1/analysis/review_cases.jsonl",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "n_cases": 0
+  }
+}

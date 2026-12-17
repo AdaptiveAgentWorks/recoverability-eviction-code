@@ -1,0 +1,26 @@
+{
+  "fingerprint": "7aacf9d50fdabf1fa12ec13ffed3ae98bb331e8ddef499edbf53ffbf5673d9e8",
+  "updated_at": "2026-09-08T01:28:19.472042+00:00",
+  "n_calibration_success": 1,
+  "n_calibration_expected": 16,
+  "n_benchmark_expected": 96,
+  "stop": {
+    "kind": "TECHNICAL_STOP",
+    "errors": [
+      {
+        "audit_id": "cal01",
+        "model": "glm-5.2",
+        "phase": "calibration",
+        "error_type": "AuditError",
+        "error": "RETRY_EXHAUSTED: glm-5.2/cal01"
+      }
+    ]
+  },
+  "sample_size": 48,
+  "interpretation": "New reference-based audit; never replaces old scores or validates B2.",
+  "status": "STOPPED_TECHNICAL_STOP",
+  "n_attempts": 3,
+  "n_error_attempts": 2,
+  "n_unresolved_requests": 1,
+  "n_benchmark_success": 0
+}

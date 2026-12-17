@@ -1,0 +1,153 @@
+{
+  "protocol": "co-check-blind-audit-v1",
+  "protocol_sha256": "cab086cdf8065573f0ab396edda316e48c16463c11bce6964df8a77aa94fe2fb",
+  "created_at_utc": "2026-09-08T01:16:35.226617+00:00",
+  "n_selected": 48,
+  "n_selected_by_stratum": {
+    "D": 24,
+    "P": 12,
+    "N": 12
+  },
+  "n_selection_shortfalls": 0,
+  "n_model_calls": 0,
+  "n_error": 0,
+  "new_semantic_labels": 0,
+  "inputs": [
+    {
+      "path": "data/longmemeval_s_cleaned.json",
+      "sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442"
+    },
+    {
+      "path": "experiments/prepare_co_check_blind_audit_v1.py",
+      "sha256": "d5ec4875581d0293f748b6f3c19d60a263c01efb07addd4c67c307ee55b648a7"
+    },
+    {
+      "path": "experiments/run_full_context_minimax.py",
+      "sha256": "f44aedfe246f17cbe0df34192637eca57919d76d18dae7634710e4d55582ce05"
+    },
+    {
+      "path": "experiments/test_prepare_co_check_blind_audit_v1.py",
+      "sha256": "1f7269832c0d737faef0e6cccd1df7a9207e234f9555216354d85ff5c53515c8"
+    },
+    {
+      "path": "experiments/wp_common.py",
+      "sha256": "e91580151c52a522677166bb23a1e4667f42f9bd433b2c8fb7cfdff3233ac27e"
+    },
+    {
+      "path": "paper_a/CO_CHECK_BLIND_AUDIT_CONTRACT_V1_2026-09-08.md",
+      "sha256": "cab086cdf8065573f0ab396edda316e48c16463c11bce6964df8a77aa94fe2fb"
+    },
+    {
+      "path": "results/full_500/qa_rows/qa_predictions.jsonl",
+      "sha256": "e9501bc18fc9dc08494152aedf37012d046341a468b90b59874950c189aa8b81"
+    },
+    {
+      "path": "results/full_500/scripts/qa_rows.py",
+      "sha256": "4d2981adb0c2f2bf8f6c1da44d63e1f338a1dfb833370b4f27543911cc299cb7"
+    },
+    {
+      "path": "results/full_500/scripts/qa_ss.py",
+      "sha256": "afd8539cb83006b080e688c97006615ffc1a647dff7d03aaeba82c44bdab204e"
+    },
+    {
+      "path": "results/high_low_split/final/clean25_operand6_merged/question_frequency_table.csv",
+      "sha256": "95c148a07ff58a1692a916cf22f6e8cce497d78354ba69d813daafbc55681e3e"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "results/co_check_blind_audit_v1/prepared/blind_packets.jsonl",
+      "sha256": "4e65d1ff7b25d4a8cfb1ccff9725ba1bb3d531c9b08f0a2ac42de90e48d0740e",
+      "size_bytes": 51299
+    },
+    {
+      "path": "results/co_check_blind_audit_v1/prepared/sealed_mapping.jsonl",
+      "sha256": "8c4a41d5c44ed267f8deb59bf26f6683213eccd6ac4b34173333fef2d2bb358c",
+      "size_bytes": 40426
+    },
+    {
+      "path": "results/co_check_blind_audit_v1/prepared/presentation_order.json",
+      "sha256": "87c7aa59cec679f9457187620f77b90b5fae32d7a6c78b7fe41cb78f6cfb7f0a",
+      "size_bytes": 1656
+    },
+    {
+      "path": "results/co_check_blind_audit_v1/prepared/availability.json",
+      "sha256": "b9b3ad894ee20c0009d75abe1fd7f8b70ffda42c270e7d20199ee2ee8c0a0189",
+      "size_bytes": 8364
+    },
+    {
+      "path": "results/co_check_blind_audit_v1/prepared/selection_report.json",
+      "sha256": "84dc4eb03c06110fc63d02e742ca11b248d3aad0057fee9dc1bf510478d21ce3",
+      "size_bytes": 11377
+    },
+    {
+      "path": "results/co_check_blind_audit_v1/prepared/deduplication.json",
+      "sha256": "ea87d0a9b4be4dc10608f8b43f221901fb9ef3c6294750ffc45598839b1ca3dd",
+      "size_bytes": 2010
+    }
+  ],
+  "sampling": {
+    "public_tag": "WP-co-check-blind-v1-20260908",
+    "strata_order": [
+      "D",
+      "P",
+      "N"
+    ],
+    "budgets_order": [
+      0.75,
+      0.5
+    ],
+    "groups_order": [
+      "low",
+      "mixed",
+      "high"
+    ],
+    "cycles": {
+      "D": 4,
+      "P": 2,
+      "N": 2
+    },
+    "global_unique_qid": true,
+    "row_key_fields": [
+      "question_id",
+      "mode",
+      "budget",
+      "seed"
+    ],
+    "canonical_json": "UTF-8, ensure_ascii=False, sort_keys=True, separators=(',', ':'), allow_nan=False",
+    "qid_hash": "SHA256(TAG+'|qid|'+stratum+'|'+str(budget)+'|'+group+'|'+qid)",
+    "row_hash": "SHA256(TAG+'|'+canonical_json(row_key_object))",
+    "audit_id": "'a_'+SHA256(TAG+'|audit_id|'+canonical_json(row_key_object))[:24]",
+    "presentation_hash": "SHA256(TAG+'|presentation|'+audit_id); tie break audit_id",
+    "hash_tie_breaks": "qid lexicographic, then canonical row-key JSON lexicographic"
+  },
+  "blind_packet_fields": [
+    "audit_id",
+    "hypothesis",
+    "official_prompt",
+    "question",
+    "reference"
+  ],
+  "source_row_sha256_definition": "SHA256 of original UTF-8 JSONL line bytes excluding CR/LF line terminator",
+  "dataset_projection": [
+    "question_id",
+    "question",
+    "answer",
+    "question_type"
+  ],
+  "interpretation": "Enriched diagnostic conditional on preserved short answers; no population error-rate or corrected matrix accuracy estimate. Qids overlap across inventory cells.",
+  "environment": {
+    "python": "3.12.13 (main, May 10 2026, 19:20:41) [Clang 22.1.3 ]",
+    "platform": "macOS-26.5-arm64-arm-64bit",
+    "git_commit": "49c5fc1843b23ab8c0ef22e88ca8759cbc238c41"
+  },
+  "validation": {
+    "all_source_hashes_unchanged": true,
+    "legacy_functions_ast_only": true,
+    "official_prompts_exact": true,
+    "all_raw_saved_measurements_checked": true,
+    "blind_schema_exact": true,
+    "global_qid_unique": true,
+    "no_truncated_sample_hypotheses": true
+  }
+}

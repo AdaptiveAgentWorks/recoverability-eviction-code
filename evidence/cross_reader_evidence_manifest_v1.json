@@ -1,0 +1,57 @@
+{
+  "manifest_version": "paper_a_cross_reader_evidence_v1",
+  "frozen_at": "2026-08-13",
+  "decision": "SUPPORTIVE",
+  "models": {
+    "reader": "MiniMax-M3",
+    "judge": "MiniMax-M2.7-highspeed",
+    "temperature": 0
+  },
+  "artifacts": [
+    {
+      "path": "paper_a/cross_reader_sample_v1.json",
+      "sha256": "90f7d01cdae5ca3ca4639b337fdc95aee744789981b38c9c566ab94e5d15c40b"
+    },
+    {
+      "path": "results/paper_a_cross_reader_v1_full/manifest.json",
+      "sha256": "fc473ba14a0d9253b0f70ffb5080dceeb3b57dae350000891c988ca15cf8c8bf"
+    },
+    {
+      "path": "results/paper_a_cross_reader_v1_full/status.json",
+      "sha256": "033f6253feaae98cb3e0018f37d7e2ed12b459c0e80fb0d8fe32ad7e68a7e51f"
+    },
+    {
+      "path": "results/paper_a_cross_reader_v1_full/analysis.json",
+      "sha256": "8f60b3f9a6203ecbfa3c8efc99b31d9b21930366a6bbe7aee7578ebec501ace7"
+    },
+    {
+      "path": "results/paper_a_cross_reader_v1_full/full_context_reused.json",
+      "sha256": "02d78080d697d96e72358a78530268da2143310d53b77efbcf2f760e711f30da"
+    }
+  ],
+  "coverage": {
+    "question_ids": 100,
+    "new_rows": 1400,
+    "reused_full_context_rows": 100,
+    "final_unresolved_errors": 0,
+    "first_attempt_errors_recovered_by_exact_retry": 12
+  },
+  "claims": {
+    "full_context_accuracy": 0.69,
+    "no_memory_accuracy": 0.03,
+    "capability_gap": 0.66,
+    "allstore_accuracy": 0.75,
+    "safe_first_vs_random_75": {
+      "safe_first": 0.6933333333333334,
+      "random": 0.5433333333333333,
+      "difference": 0.15,
+      "ci95": [0.08, 0.22]
+    },
+    "safe_first_vs_random_50": {
+      "safe_first": 0.47,
+      "random": 0.39,
+      "difference": 0.08,
+      "ci95": [-0.0033333333333333305, 0.16666666666666666]
+    }
+  }
+}

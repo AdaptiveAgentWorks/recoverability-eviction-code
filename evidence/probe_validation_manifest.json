@@ -1,0 +1,32 @@
+{
+  "manifest_version": "paper_a_probe_validation_v1",
+  "frozen_at": "2026-08-13",
+  "purpose": "Freeze the mixed positive and negative evidence used by the probe-validation table.",
+  "artifacts": [
+    {
+      "path": "results/p0_pilot/phase_cprime/RESULTS.md",
+      "sha256": "56d5da23e138bc819672cc873c8abb5bd5f4399be78e0e77c07092e50f52562a"
+    },
+    {
+      "path": "results/p0_pilot/phase_cprime/g1_resample_results.json",
+      "sha256": "7fa7a12c2beea4eacce01316d2841ef3ab7e58aee72e2387be111f850c218fa5"
+    },
+    {
+      "path": "results/p0_pilot/boundary_band/RESULTS.md",
+      "sha256": "0929d6b25e58393259b6f2b6d7c205b9159961b380a27b08d2052df35942a0c2"
+    },
+    {
+      "path": "results/full_500/probe_b2/PROBE_SUMMARY.json",
+      "sha256": "812dbc9ef40c07992a2142e8932fff5683d8194fc0ab103a64fade38ffe2970f"
+    }
+  ],
+  "claims": {
+    "g1_resample": {"n": 52, "rate": 0.9615384615384616, "ci_lower": 0.87},
+    "g2_false_full": {"numerator": 1, "denominator": 60},
+    "minimum_pairwise_exact_agreement": 0.767,
+    "cross_family_auc": [0.865, 0.862, 0.872],
+    "b2_max_essential_survival_loss_pp": 0.8,
+    "b2_second_model_call_reduction": 0.76
+  },
+  "interpretation_guard": "The probe passed discrimination and cost gates but failed the preregistered exact cross-model agreement gate; it is an operational policy signal, not a model-invariant ground-truth label."
+}

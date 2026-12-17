@@ -1,0 +1,10 @@
+{
+ "n_items": 113478,
+ "safe_frac": 0.1971659704964839,
+ "boundary_frac": 0.20032076702092036,
+ "hard_frac": 0.6025132624825957,
+ "ds_fallback_items": 4,
+ "ds_fallback_reason": "Ark SensitiveContentDetected (deterministic), m27 verdict retained per B2 degradation",
+ "protocol": "B2 partial-band (m27 full scan + DS recheck on partial verdicts)",
+ "date": "2026-07-17"
+}

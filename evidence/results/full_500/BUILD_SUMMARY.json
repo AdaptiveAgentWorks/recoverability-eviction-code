@@ -1,0 +1,10 @@
+{
+ "n_stores": 500,
+ "median_tokens": 4617.0,
+ "total_tokens": 2305684,
+ "median_canonical": 229.0,
+ "total_items": 113478,
+ "win_err_total": 0,
+ "prompt_version": "vtight3-2026-07-12",
+ "date": "2026-07-14"
+}

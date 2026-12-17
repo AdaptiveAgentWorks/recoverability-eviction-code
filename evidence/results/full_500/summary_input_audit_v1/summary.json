@@ -1,0 +1,2089 @@
+{
+  "analysis_id": "paper-a-legacy-summary-input-audit-v1",
+  "created_at_utc": "2026-09-07T23:59:02.334066+00:00",
+  "post_hoc": true,
+  "model_calls": 0,
+  "n_error_offline_analysis": 0,
+  "n_stores": 500,
+  "n_stores_missing_session_summaries": 9,
+  "n_missing_session_summaries": 15,
+  "n_sessions_expected": 23867,
+  "n_sessions_summarized": 23852,
+  "affected_stores": [
+    {
+      "question_id": "352ab8bd",
+      "n_sessions": 49,
+      "n_summarized": 48,
+      "n_missing_session_summaries": 1
+    },
+    {
+      "question_id": "4c36ccef",
+      "n_sessions": 49,
+      "n_summarized": 48,
+      "n_missing_session_summaries": 1
+    },
+    {
+      "question_id": "73d42213",
+      "n_sessions": 49,
+      "n_summarized": 48,
+      "n_missing_session_summaries": 1
+    },
+    {
+      "question_id": "86f00804",
+      "n_sessions": 43,
+      "n_summarized": 42,
+      "n_missing_session_summaries": 1
+    },
+    {
+      "question_id": "8e91e7d9",
+      "n_sessions": 47,
+      "n_summarized": 46,
+      "n_missing_session_summaries": 1
+    },
+    {
+      "question_id": "e47becba",
+      "n_sessions": 53,
+      "n_summarized": 49,
+      "n_missing_session_summaries": 4
+    },
+    {
+      "question_id": "e48988bc",
+      "n_sessions": 50,
+      "n_summarized": 46,
+      "n_missing_session_summaries": 4
+    },
+    {
+      "question_id": "gpt4_213fd887",
+      "n_sessions": 45,
+      "n_summarized": 44,
+      "n_missing_session_summaries": 1
+    },
+    {
+      "question_id": "gpt4_468eb064",
+      "n_sessions": 48,
+      "n_summarized": 47,
+      "n_missing_session_summaries": 1
+    }
+  ],
+  "inputs": [
+    {
+      "path": "results/full_500/stores_ss/001be529.json",
+      "sha256": "bbad08adf6a683be635d3947b6bbb9e8e8ca365e928cf1258f7ce38b950ca426"
+    },
+    {
+      "path": "results/full_500/stores_ss/00ca467f.json",
+      "sha256": "0edb89d6531e74849123d94a27add8db6537e3941cd901b497a163c8cfb1d854"
+    },
+    {
+      "path": "results/full_500/stores_ss/0100672e.json",
+      "sha256": "868486138b45522f220ab47f1bc6da0c93212620b878289f96da56e40074bbc8"
+    },
+    {
+      "path": "results/full_500/stores_ss/01493427.json",
+      "sha256": "cd5093c679e19210e34d0ea411daef8f0b8b3aef33be7b9d0db5eb8633505c32"
+    },
+    {
+      "path": "results/full_500/stores_ss/031748ae.json",
+      "sha256": "12504095a0e2f86968aeae42710b5221602f3e5eb84b78fb86e3f3ead5e5e983"
+    },
+    {
+      "path": "results/full_500/stores_ss/031748ae_abs.json",
+      "sha256": "e9e70cec19106ec750b0ec6dfee619ee67e567f9cab9753a794954f594e2b2d4"
+    },
+    {
+      "path": "results/full_500/stores_ss/06878be2.json",
+      "sha256": "79f63ea697ae74e1c9bae7da4e56230937672e1f5353b0e5feedcbd06d1f982e"
+    },
+    {
+      "path": "results/full_500/stores_ss/06db6396.json",
+      "sha256": "bfed67fd8c0039139a08405e70eb0096077ea709f3a23c2c25e1132ad4ff3337"
+    },
+    {
+      "path": "results/full_500/stores_ss/06f04340.json",
+      "sha256": "7f743d52a9fb7cdded4dfe232ac6ea7276a7ba7a827fb531beeb25cc5f4e5982"
+    },
+    {
+      "path": "results/full_500/stores_ss/07741c44.json",
+      "sha256": "fe952a092f67cf8ea9a714b3af9c86cba93247aefa28da96c82ee1c7455851ac"
+    },
+    {
+      "path": "results/full_500/stores_ss/07741c45.json",
+      "sha256": "6e9e46fa7965f3dfe1f6c9a1b38158a81c1502110ccc3790877daebf50c5fa9b"
+    },
+    {
+      "path": "results/full_500/stores_ss/078150f1.json",
+      "sha256": "c4b3ce28f558cd1100a5bd986c49ec7eaa251cab7c8c533723b42580421acea3"
+    },
+    {
+      "path": "results/full_500/stores_ss/07b6f563.json",
+      "sha256": "b8b95842e394f6da02783479684a434c79f856f166a0c3540ba5b286a7a02f23"
+    },
+    {
+      "path": "results/full_500/stores_ss/0862e8bf.json",
+      "sha256": "c357aed167e21e57599f09d71e208e8becf3735119b94a8558c6c1598279489e"
+    },
+    {
+      "path": "results/full_500/stores_ss/0862e8bf_abs.json",
+      "sha256": "100dc9364a6778998db98636a890c02dc87e02d49c4b3005d20ccda2954ed9b4"
+    },
+    {
+      "path": "results/full_500/stores_ss/08e075c7.json",
+      "sha256": "795b9ba80e2d8bbda99f33ea2c5f1ad490900e31920167076034a1f611426ad5"
+    },
+    {
+      "path": "results/full_500/stores_ss/08f4fc43.json",
+      "sha256": "a5f57ac272d2733df5f582663d2328c1bd3bc58275114c09e7a089139b8a03b2"
+    },
+    {
+      "path": "results/full_500/stores_ss/0977f2af.json",
+      "sha256": "3b7a3ddfb4921d1064446aefaba6ae144b8e6fa7242ef2ffa2e39d8d5e3f31fc"
+    },
+    {
+      "path": "results/full_500/stores_ss/099778bb.json",
+      "sha256": "4d81f4c1a2c170a7b0ccbefee641dffbd4184c73f9f27f9d4d1d8b842b52d721"
+    },
+    {
+      "path": "results/full_500/stores_ss/09ba9854.json",
+      "sha256": "4ea219c97a21fe1b21077bdb1b79cdea60bf499a20336b462e36e900caf325ba"
+    },
+    {
+      "path": "results/full_500/stores_ss/09ba9854_abs.json",
+      "sha256": "0986b83c4791890e62ad38f7a70b4bab134265ad9c870258fdb0aacdad6f1eb8"
+    },
+    {
+      "path": "results/full_500/stores_ss/09d032c9.json",
+      "sha256": "918822ec0154e3f28d162dbec6cbb4ef4a43aa0202b5c0e5499c5ff9038fb9da"
+    },
+    {
+      "path": "results/full_500/stores_ss/0a34ad58.json",
+      "sha256": "201e7b51941e4a7ad32c89feedd2bd5fdbb4c5f353e5b8f339cb137e6ea8612f"
+    },
+    {
+      "path": "results/full_500/stores_ss/0a995998.json",
+      "sha256": "a88f44514ee164290b6ec5a8af0f5fe2ec7fcc3425e8d50a1a18a4fd5e564c44"
+    },
+    {
+      "path": "results/full_500/stores_ss/0bb5a684.json",
+      "sha256": "86fa779265198d98084cc7148ac5012ca62c1d08342723bd1501b7592c9c33de"
+    },
+    {
+      "path": "results/full_500/stores_ss/0bc8ad92.json",
+      "sha256": "5eb651197e9466dac99fdd32e9c2656d5b454c7e2aa8990cc5ecc1eca416613d"
+    },
+    {
+      "path": "results/full_500/stores_ss/0bc8ad93.json",
+      "sha256": "29a49a82ae9af03ce8c188a7f892ac588a32c69d20783d441afde6d83274de2d"
+    },
+    {
+      "path": "results/full_500/stores_ss/0db4c65d.json",
+      "sha256": "f20772299e78fadfa576f114336b17729b834c8c0957ea0e9de83934d9a103bd"
+    },
+    {
+      "path": "results/full_500/stores_ss/0ddfec37.json",
+      "sha256": "83c9db1555783a4580c741bc1778cd50efd81a7ec803a0d97c3a36e140f0dc1a"
+    },
+    {
+      "path": "results/full_500/stores_ss/0ddfec37_abs.json",
+      "sha256": "6a0b7884b942060a547d24430faf33b654b00619a05f6097e0dd4b79644be385"
+    },
+    {
+      "path": "results/full_500/stores_ss/0e4e4c46.json",
+      "sha256": "de2fa9678ae5e38980f717f126a5611d7509e3688011080cc90153084eff0967"
+    },
+    {
+      "path": "results/full_500/stores_ss/0e5e2d1a.json",
+      "sha256": "9f87415004afb4f38fe2eb676572850f379ae7e91ddf26429e8a512437223d2b"
+    },
+    {
+      "path": "results/full_500/stores_ss/0ea62687.json",
+      "sha256": "65ae0d15cb2633a5f3edf4a98add555a1eb2451a82a71d5ffdae549fd0d76245"
+    },
+    {
+      "path": "results/full_500/stores_ss/0edc2aef.json",
+      "sha256": "440eafd179a483f34f8be7e01b66c0c21462354fe44dd9cf5ed22143915c1aff"
+    },
+    {
+      "path": "results/full_500/stores_ss/0f05491a.json",
+      "sha256": "c99f9e793ec78db6c2f87497e92f50d8e22bde688827f2f587278917e7a2cb0d"
+    },
+    {
+      "path": "results/full_500/stores_ss/10d9b85a.json",
+      "sha256": "1c5c44fd347ed57b850f88dee4c55ce67c9898d15d63da9b1e2876ae45b0ce2b"
+    },
+    {
+      "path": "results/full_500/stores_ss/10e09553.json",
+      "sha256": "abc33d303029dea6ba4c203d4de31d78bd94d2afff57790783801a9aed5b7aa6"
+    },
+    {
+      "path": "results/full_500/stores_ss/118b2229.json",
+      "sha256": "3aad7dd286dc436b0026577d52b1e4dd2f0f34d538edb6673de9fb46c22604ff"
+    },
+    {
+      "path": "results/full_500/stores_ss/1192316e.json",
+      "sha256": "f2ce2e82d00be60654490949b5e3349b913824fa5c49d6ce4b21782e9a4bac93"
+    },
+    {
+      "path": "results/full_500/stores_ss/129d1232.json",
+      "sha256": "f63fef6d75f2211ca5c5d96f73174ce1c708ed66e87393400b7978e63c93f86c"
+    },
+    {
+      "path": "results/full_500/stores_ss/1568498a.json",
+      "sha256": "6e16b7087d7810503370546c1fe6873b6b22c154ded1a7470221c28b6b11624b"
+    },
+    {
+      "path": "results/full_500/stores_ss/15745da0.json",
+      "sha256": "438b9cf3852c48012b8dd027c646abd0cdd83dd78ee03273fe76ada40ae986b6"
+    },
+    {
+      "path": "results/full_500/stores_ss/15745da0_abs.json",
+      "sha256": "22304387884620c0e3492a81abb93cdbf64044610e543e67492634c94e70874e"
+    },
+    {
+      "path": "results/full_500/stores_ss/157a136e.json",
+      "sha256": "3781b5418493938c321873876779d074b07da26c1395a2275cf9fac9e74d28ef"
+    },
+    {
+      "path": "results/full_500/stores_ss/16c90bf4.json",
+      "sha256": "ca50e56829e14f78d7e4b160dcd760ccb99e52a44ca3e2bebd6e5554521129f9"
+    },
+    {
+      "path": "results/full_500/stores_ss/184da446.json",
+      "sha256": "f3c093c6f21522d5f4184563556a2430e4f4589aadc3a3d18db4cf3172b67d53"
+    },
+    {
+      "path": "results/full_500/stores_ss/18bc8abd.json",
+      "sha256": "cff4cbf843b117e0e52891426f27e16448470867967877d65ed520afb1df3ad7"
+    },
+    {
+      "path": "results/full_500/stores_ss/18dcd5a5.json",
+      "sha256": "c8adb13698df961d8e82cbbb093a78dfcc6d544752324a59b8b54576f3722731"
+    },
+    {
+      "path": "results/full_500/stores_ss/1903aded.json",
+      "sha256": "489a305771754df6322c9807000d002482f12a3964a1c248842bd227d46584ff"
+    },
+    {
+      "path": "results/full_500/stores_ss/195a1a1b.json",
+      "sha256": "fc215ea58d4c30643ddc373d42920e5764d0680f15950b2e1f350a8e52937bc9"
+    },
+    {
+      "path": "results/full_500/stores_ss/19b5f2b3.json",
+      "sha256": "13e0691c7657a6e70e76b305dec1471b6f0e8bbce3af6adb3782e3c6f89b6098"
+    },
+    {
+      "path": "results/full_500/stores_ss/19b5f2b3_abs.json",
+      "sha256": "1a2da6bdbc7f2494f1142d5ea9651a99eb8f4ac2e9f162853ccbda2908e1f520"
+    },
+    {
+      "path": "results/full_500/stores_ss/1a1907b4.json",
+      "sha256": "36a50af2910215a3d92ee8cec784f9882b58b6b18cd45da7a7cbbf20945bae11"
+    },
+    {
+      "path": "results/full_500/stores_ss/1a8a66a6.json",
+      "sha256": "390a93007e828a293b2fd0841b425e7b07e27421fb2678d204e2708772d2a3c3"
+    },
+    {
+      "path": "results/full_500/stores_ss/1b9b7252.json",
+      "sha256": "3730c34b199dcec5c55cadc817beea244a1bf545a09c2451f40d0da511ca17b7"
+    },
+    {
+      "path": "results/full_500/stores_ss/1c0ddc50.json",
+      "sha256": "0fecb67634cf93f5e8e9f50189e311744e6ea43e090fc5c884f8ab0ae8e5c66e"
+    },
+    {
+      "path": "results/full_500/stores_ss/1c549ce4.json",
+      "sha256": "ec0ab43164a9f0268c8f4bd3fc59753f62f5109f4c038e388c359c4f95172e8c"
+    },
+    {
+      "path": "results/full_500/stores_ss/1cea1afa.json",
+      "sha256": "8f0f6c2e1880eedf70a9036f6d55157fce1647a22e751ca9b0e1ce23dcd85d10"
+    },
+    {
+      "path": "results/full_500/stores_ss/1d4da289.json",
+      "sha256": "b841055f0133004f95397b5c608e2717c8d96e2b58f2beb328830fc0e2d82494"
+    },
+    {
+      "path": "results/full_500/stores_ss/1d4e3b97.json",
+      "sha256": "e42202d5c5ad033a4d6aff591ff0047a4daabe0c41c4d4c93a67f42c3dfb6038"
+    },
+    {
+      "path": "results/full_500/stores_ss/1da05512.json",
+      "sha256": "e65203b26250caeefaf6f47828a44253cf187fe8015a48fff455dd49ecfe89e8"
+    },
+    {
+      "path": "results/full_500/stores_ss/1de5cff2.json",
+      "sha256": "dc238b96dd03108ce0283ffbef76cc96369bf550d04e7970865a28eb0527a968"
+    },
+    {
+      "path": "results/full_500/stores_ss/1e043500.json",
+      "sha256": "f2f5713d2ab5162c98c7621677b53aa2d3f87bba545fca96fdb0c21f0fcfc2b9"
+    },
+    {
+      "path": "results/full_500/stores_ss/1f2b8d4f.json",
+      "sha256": "f4c3af029527fc222ec33de9f9fbd4e45ea8c9448aa9df4aa22df0c52014c0d9"
+    },
+    {
+      "path": "results/full_500/stores_ss/1faac195.json",
+      "sha256": "c278b93387dcc8b4a481e97867b92e34a757bd0b3e1c9c1611ae5b3f16411efc"
+    },
+    {
+      "path": "results/full_500/stores_ss/2133c1b5.json",
+      "sha256": "3b9bf33eae36f99c54c59585aa809fc40cedc26c5529117d014762824d079d2d"
+    },
+    {
+      "path": "results/full_500/stores_ss/2133c1b5_abs.json",
+      "sha256": "0413a9514fd787732e064f64cd615fe38b4ee97ceb7a1be2b0107ecd9ee32397"
+    },
+    {
+      "path": "results/full_500/stores_ss/21436231.json",
+      "sha256": "efe8f04c15129102f599b098d0713b1674bf499a45c7058955a4b8c3e9bb2f3c"
+    },
+    {
+      "path": "results/full_500/stores_ss/21d02d0d.json",
+      "sha256": "6fc0bb6a504c33082acbb662be10efb510f0149a41636c44cf5c3ff5272f2330"
+    },
+    {
+      "path": "results/full_500/stores_ss/22d2cb42.json",
+      "sha256": "5a2f9e7f06ed688914beaba7d195fe36ad145db78df34cb0adf047fbd4f7b8d5"
+    },
+    {
+      "path": "results/full_500/stores_ss/2311e44b.json",
+      "sha256": "480a90d320aee7acb896979099aa83385572f8263867376443f454cffbcbce55"
+    },
+    {
+      "path": "results/full_500/stores_ss/2311e44b_abs.json",
+      "sha256": "b5b4680dc1a46b6481dd7caac659dbc94c4a590e8be3b15a29fff2eec3a3fff9"
+    },
+    {
+      "path": "results/full_500/stores_ss/2318644b.json",
+      "sha256": "60fc4b871c335ad167ec96c40319e48f39e543149e146e00dfff2226b6281c02"
+    },
+    {
+      "path": "results/full_500/stores_ss/25e5aa4f.json",
+      "sha256": "4c12a67f78949828fd167f8e02457ef605a6e113202b50a3ad3fe46f8a6cc751"
+    },
+    {
+      "path": "results/full_500/stores_ss/2698e78f.json",
+      "sha256": "61cade1bc791927902cc0763fb2dc9642608324d46e193a212b17c59d99e3311"
+    },
+    {
+      "path": "results/full_500/stores_ss/2698e78f_abs.json",
+      "sha256": "50e9c99b068cdb97ccc37e0df7d0b35bb78787443f8fc73c5690e034f484eb82"
+    },
+    {
+      "path": "results/full_500/stores_ss/26bdc477.json",
+      "sha256": "fdf54ea1652bec37fbd636e662f07ccd0a49bf78cae7921eeed0a169cff7659f"
+    },
+    {
+      "path": "results/full_500/stores_ss/27016adc.json",
+      "sha256": "815ee49b97e8819743ca23d36e4840edbe3b60ee7cce73da8870dcdce2ac52d5"
+    },
+    {
+      "path": "results/full_500/stores_ss/2788b940.json",
+      "sha256": "7fad253194229919131776ecdcb64ce0e2aaab5586f33879fecdcd2e724117ce"
+    },
+    {
+      "path": "results/full_500/stores_ss/28bcfaac.json",
+      "sha256": "4c276f0280da8b8fd4c0014b1a658b9e85936cb25879ebba311b2752c7001bb9"
+    },
+    {
+      "path": "results/full_500/stores_ss/28dc39ac.json",
+      "sha256": "baf05bd2758d3ca4fee07ecd9beea9cdeb56df17f6f71e0723899bbeaa2ad844"
+    },
+    {
+      "path": "results/full_500/stores_ss/29f2956b.json",
+      "sha256": "dbf81a17e85a63aa270e31a79e09c056c8ac8d98a486c195113e12c64f89eb00"
+    },
+    {
+      "path": "results/full_500/stores_ss/29f2956b_abs.json",
+      "sha256": "8fcda8e91108a7e7d28ca62f732afbbfed01825beee10bee8cabc602225bc29b"
+    },
+    {
+      "path": "results/full_500/stores_ss/2a1811e2.json",
+      "sha256": "0691279867264edf9078b88df40bf119e6afaeee9711ce1ba09d414a1e9186ae"
+    },
+    {
+      "path": "results/full_500/stores_ss/2b8f3739.json",
+      "sha256": "8a1f510827ab8e5df9bf95f8ab10baafcf7a811b80ef9b80f0d704a9fea6a011"
+    },
+    {
+      "path": "results/full_500/stores_ss/2bf43736.json",
+      "sha256": "eb6b58b8f1782ffc7236bc424ecce66526878a198a228ace03786071a8981b2f"
+    },
+    {
+      "path": "results/full_500/stores_ss/2c63a862.json",
+      "sha256": "65b70e887b3d08abec9518581b940edffcf9211996c6127b1f85a6d231df2eb5"
+    },
+    {
+      "path": "results/full_500/stores_ss/2ce6a0f2.json",
+      "sha256": "d78e05e0037884e48316e3cda4d51ce9baba3e8a1d5516bbac6749e415543772"
+    },
+    {
+      "path": "results/full_500/stores_ss/2e6d26dc.json",
+      "sha256": "a998e0d4b126b9aebf042bf69c63b24b44bc2a5d2cdcbc2169d1e4de3b423375"
+    },
+    {
+      "path": "results/full_500/stores_ss/2ebe6c90.json",
+      "sha256": "aec9e52dde99ee6cd1c4a92b8e0defc20aabecb8f888dc586dd6331f26e21e68"
+    },
+    {
+      "path": "results/full_500/stores_ss/2ebe6c92.json",
+      "sha256": "cdc8e2038b7e3bf29523ee03e4707e377a86c4e6657beeb2b9c527e8055ba0b1"
+    },
+    {
+      "path": "results/full_500/stores_ss/311778f1.json",
+      "sha256": "989dc5103151e0c0c12e63659574abd89b72f1bf4f94beb24b6739ad10b87c93"
+    },
+    {
+      "path": "results/full_500/stores_ss/32260d93.json",
+      "sha256": "1c00f32ec876c07b7c9634472fdac0a34e56f8a683e7b014681a0f97ea80ad6b"
+    },
+    {
+      "path": "results/full_500/stores_ss/3249768e.json",
+      "sha256": "34b0fbf2381c8d8d2b68bc6d5191472c6a210773829cedbeaa696421bdda4982"
+    },
+    {
+      "path": "results/full_500/stores_ss/352ab8bd.json",
+      "sha256": "ff092966e44984f94dddccb149b98df5e66e64d6a049a3899a1c881295352230"
+    },
+    {
+      "path": "results/full_500/stores_ss/35a27287.json",
+      "sha256": "0a94b20433c9e3b7555dc4dc12277eab2c7cfb0c6eb547c98a06c56fb5b69ffb"
+    },
+    {
+      "path": "results/full_500/stores_ss/36580ce8.json",
+      "sha256": "a3f9c61524b76eda44c53ca57b8159698715729772b45df5e3ffd9af8a1a7a8e"
+    },
+    {
+      "path": "results/full_500/stores_ss/36b9f61e.json",
+      "sha256": "8e394543166f0dc9c99bd1d17666cbd15674626421e235dff39bb65a4ca0a4d1"
+    },
+    {
+      "path": "results/full_500/stores_ss/370a8ff4.json",
+      "sha256": "e15e82986ba8ac4e7082ec2f07009ef585d56fee9a127a48637511853e4a9736"
+    },
+    {
+      "path": "results/full_500/stores_ss/37d43f65.json",
+      "sha256": "acac0b77dc4bcdea3f79a8adfff06477051fad314659f1b0ceb2d620e146dc17"
+    },
+    {
+      "path": "results/full_500/stores_ss/37f165cf.json",
+      "sha256": "c7f117e3884fbda370c7aa3bf4244e752846f6ac301f47cc19a73309634b77fb"
+    },
+    {
+      "path": "results/full_500/stores_ss/38146c39.json",
+      "sha256": "b6f1f1b88e8ee13007e8262a06230b06228cdd31fce72aa0e2390b2422c36bfe"
+    },
+    {
+      "path": "results/full_500/stores_ss/3a704032.json",
+      "sha256": "ca320268bf9f61ce271e133172c22c8554eeea5a6dce71608cd103bbd202759d"
+    },
+    {
+      "path": "results/full_500/stores_ss/3b6f954b.json",
+      "sha256": "c774f6f6d8bf2e67606af2a3f48fa97b33170cac882f232a6f1b1cac9a7a1aed"
+    },
+    {
+      "path": "results/full_500/stores_ss/3ba21379.json",
+      "sha256": "109a598bf032346e018aeb1c2f7fccbdd8f199b8add8b7f231dd14c87446fc6a"
+    },
+    {
+      "path": "results/full_500/stores_ss/3c1045c8.json",
+      "sha256": "774487321ede5815abe48f11f8c03674510a6e5ca7ed4e9488ac53f640d673b3"
+    },
+    {
+      "path": "results/full_500/stores_ss/3d86fd0a.json",
+      "sha256": "cad2e2d5e06f5bd1b7bbdffcf31b45e4bfec2d2b264a8e5d20722cafc6968b9c"
+    },
+    {
+      "path": "results/full_500/stores_ss/3e321797.json",
+      "sha256": "9753775df121d75b2fe53807c15c355a8ff1cda140b4c88a1fb468c2ee60b589"
+    },
+    {
+      "path": "results/full_500/stores_ss/3f1e9474.json",
+      "sha256": "781511db5d42505ecf7eaf9e74540af3ae208d69106e3d9cebeeebcf94d51567"
+    },
+    {
+      "path": "results/full_500/stores_ss/3fdac837.json",
+      "sha256": "dee10569d30fb387faef9abfc82b6dcfd666a19cff926fa70854c41bda70e90d"
+    },
+    {
+      "path": "results/full_500/stores_ss/3fe836c9.json",
+      "sha256": "45066f13474579d8648e92afac3985ef0267d9e276f6ee5b8a7a59bd7a9b7835"
+    },
+    {
+      "path": "results/full_500/stores_ss/4100d0a0.json",
+      "sha256": "9f67d089ddf34eb6e79dd2dfc6efae2ef927e7f81258aabf2bdf05b1d5a98aee"
+    },
+    {
+      "path": "results/full_500/stores_ss/41275add.json",
+      "sha256": "d20ccaea80308f5377103bc46f58d7d13eea99106c2edfbf850f0b67f5c41f20"
+    },
+    {
+      "path": "results/full_500/stores_ss/41698283.json",
+      "sha256": "e986758c55c3b6960062418e7ce6c01892249e141483f793f944fb602ad13b97"
+    },
+    {
+      "path": "results/full_500/stores_ss/42ec0761.json",
+      "sha256": "ad2520199695ab1113f6f74206e7378a49d82210ff9331df733dd8e1b6c606a2"
+    },
+    {
+      "path": "results/full_500/stores_ss/4388e9dd.json",
+      "sha256": "f46f1cf939d03dce33a37c7efa6b9d812d76ab600db26b6fb853847ea8eab4e8"
+    },
+    {
+      "path": "results/full_500/stores_ss/45dc21b6.json",
+      "sha256": "160be307c77f600e13f070624b38703eb0ebb5d4e48688a81bd586b9fb3add9a"
+    },
+    {
+      "path": "results/full_500/stores_ss/46a3abf7.json",
+      "sha256": "ead39f280e2d37643d50211eb05f6144cc28b21b2e5ca04844163490d269af4b"
+    },
+    {
+      "path": "results/full_500/stores_ss/488d3006.json",
+      "sha256": "fa127d62da6704d1c58bb83806ddd06ce63341b8ac9ee8f27bfa6009ad7ce0b4"
+    },
+    {
+      "path": "results/full_500/stores_ss/4adc0475.json",
+      "sha256": "feab8923b254e2c10f6c03629b1c3a7f9f7163a55b3424fadbee248d5a4a4c77"
+    },
+    {
+      "path": "results/full_500/stores_ss/4b24c848.json",
+      "sha256": "61026a787777a086f7ceaa72585790e7d491294ae52c4d2e91fd5330026a450c"
+    },
+    {
+      "path": "results/full_500/stores_ss/4baee567.json",
+      "sha256": "82745955178669ac1edf3b9d04eefdc12bf2c23dd7bd3c2102f24f780928c591"
+    },
+    {
+      "path": "results/full_500/stores_ss/4bc144e2.json",
+      "sha256": "2b44017218075d1088c926d26686711b7adf154f20871123bd8d881c1d9154c1"
+    },
+    {
+      "path": "results/full_500/stores_ss/4c36ccef.json",
+      "sha256": "53ef289fedccfcd82b14e29c9c7c54ae08dda37e3a4edcc03566cf81bd9b217e"
+    },
+    {
+      "path": "results/full_500/stores_ss/4d6b87c8.json",
+      "sha256": "d64ea79f7a7781dae8cceca06dca3dab080ce58cf42f0a992c76876404fd2603"
+    },
+    {
+      "path": "results/full_500/stores_ss/4dfccbf7.json",
+      "sha256": "5aa1c537a08c8a6ebd0dfc460c683439ffe71975c7d6b89d9d37138dcecb5970"
+    },
+    {
+      "path": "results/full_500/stores_ss/4dfccbf8.json",
+      "sha256": "20bf3d451bbb381e71a866e77753f14c6e660b95c923d4859b8eb98d5bed3cdd"
+    },
+    {
+      "path": "results/full_500/stores_ss/4f54b7c9.json",
+      "sha256": "61f62a26f390715e25c8ab5ccc327c91f41e2bbdcc774544098fad2aba669e1a"
+    },
+    {
+      "path": "results/full_500/stores_ss/4fd1909e.json",
+      "sha256": "c378a8260d5f5e7d258fea61a0cb5f64cffd84d20d10ce7a75aaf76218e85fde"
+    },
+    {
+      "path": "results/full_500/stores_ss/5025383b.json",
+      "sha256": "3d546040550dffa0ad1386c1a5148370a9ecfada9ff7d5d41c298dec02e8a350"
+    },
+    {
+      "path": "results/full_500/stores_ss/505af2f5.json",
+      "sha256": "b628e9ea3c8390fef3fb79ff79bd77c6cb1c31c614c3f0479a1df3cd13232605"
+    },
+    {
+      "path": "results/full_500/stores_ss/50635ada.json",
+      "sha256": "8a4f0500d59fb2aa2e9514647200df1a31999e9e5599e2b458045641d96c286a"
+    },
+    {
+      "path": "results/full_500/stores_ss/51a45a95.json",
+      "sha256": "fb40b0813df2aa44b3dca6866ebbd28171670018c7bb0e74c9b327893fc38f27"
+    },
+    {
+      "path": "results/full_500/stores_ss/51b23612.json",
+      "sha256": "d160e5691b62ce31fd108e0471e1d45a090286e70350f4b2dc7b9013248857ba"
+    },
+    {
+      "path": "results/full_500/stores_ss/51c32626.json",
+      "sha256": "fb38fbe5c3d6f8aa009f52a5de0eb6f346b26c6e2316fa398e236df952b43dc3"
+    },
+    {
+      "path": "results/full_500/stores_ss/54026fce.json",
+      "sha256": "ba513757d26ac1bf64c668f3d665d9ceba70a7e24ff7a04a51538df6986f5b94"
+    },
+    {
+      "path": "results/full_500/stores_ss/545bd2b5.json",
+      "sha256": "2008ac2a4f8db68caab2a3b2cc73d2422d5d9546c70ebc56a950177dfd7aaa4d"
+    },
+    {
+      "path": "results/full_500/stores_ss/55241a1f.json",
+      "sha256": "5714fff80f58d67e5aa79013de2b4bc9b784e3518543c69436f24a2ca7873ac7"
+    },
+    {
+      "path": "results/full_500/stores_ss/561fabcd.json",
+      "sha256": "e7dc3d9c6626ad837538f2a9c1416d799b9f9c427ca3a7640395482dccdb7d1c"
+    },
+    {
+      "path": "results/full_500/stores_ss/577d4d32.json",
+      "sha256": "ac8d20de55218f0e79001bdd1ba01d70c7f899c4bc667ef8e0bc8f9753b1941b"
+    },
+    {
+      "path": "results/full_500/stores_ss/57f827a0.json",
+      "sha256": "9090524bef637c5b8aa60d3f3b5f911cb32218742fd411f656e3e0d368ccd64c"
+    },
+    {
+      "path": "results/full_500/stores_ss/5809eb10.json",
+      "sha256": "3f6b4ebbf3e3cb997fd255331544b619e4d2b682427bffa39243eadf482c7ae8"
+    },
+    {
+      "path": "results/full_500/stores_ss/5831f84d.json",
+      "sha256": "f3cd520e2b7e46c01545f4ff5c07c774f3eadbb6da06cbe23f3162480ce8261e"
+    },
+    {
+      "path": "results/full_500/stores_ss/58470ed2.json",
+      "sha256": "a8753fa8b8232486bb980167e4fc0de05c658a25754158e5437f42d1244516fc"
+    },
+    {
+      "path": "results/full_500/stores_ss/58bf7951.json",
+      "sha256": "e1632a0b51f851a3973a8df233e9a22c11251102abb8158f341b2b3c8783104b"
+    },
+    {
+      "path": "results/full_500/stores_ss/58ef2f1c.json",
+      "sha256": "65f2f26cca10a10c5ad7df66459980e4444edc0aabf54a1ecff170ef6ad6b83c"
+    },
+    {
+      "path": "results/full_500/stores_ss/59524333.json",
+      "sha256": "62a83b4a409c9ad48306f97d04ec9e3c2a54206f3418b5a9cead167ff6ee8810"
+    },
+    {
+      "path": "results/full_500/stores_ss/5a4f22c0.json",
+      "sha256": "26a81561ac9875df3bfd0b50a7069f15434ccdc06de7cad005d039691b2eeb97"
+    },
+    {
+      "path": "results/full_500/stores_ss/5a7937c8.json",
+      "sha256": "ddbdf84ecb4f99591efcb42324a58f3d5f9ce84eddc257a1ff8205cc9ee6ffb2"
+    },
+    {
+      "path": "results/full_500/stores_ss/5c40ec5b.json",
+      "sha256": "203d98a233c0bc231a2438123304e410360f3bcd33a819292e0be06be5ab81a7"
+    },
+    {
+      "path": "results/full_500/stores_ss/5d3d2817.json",
+      "sha256": "af4c80a4efdadf59964e1e544d985fb97104254771f3a43ada5787df987875b5"
+    },
+    {
+      "path": "results/full_500/stores_ss/5e1b23de.json",
+      "sha256": "2c0ad142293547204dbe2e6872274661755962361340e075511aed7ffdc15f7a"
+    },
+    {
+      "path": "results/full_500/stores_ss/60036106.json",
+      "sha256": "906c0e9e63f3f340e76e279f483dcfd409c53909449adb0a7d53802378a6cc4e"
+    },
+    {
+      "path": "results/full_500/stores_ss/60159905.json",
+      "sha256": "29a51437b55975595e973d7e1b6a4c2ed27d5ae5708cd61d8a760234e09f35aa"
+    },
+    {
+      "path": "results/full_500/stores_ss/603deb26.json",
+      "sha256": "1e82f33fbdda1154ae695e18ff6202600ee4602cfb9472f6f8e768bc3372846b"
+    },
+    {
+      "path": "results/full_500/stores_ss/60472f9c.json",
+      "sha256": "f8bf0a2f4d239946647566c6eaa848f7b623b7ff52d75aa197b5f01d6ab6e6dd"
+    },
+    {
+      "path": "results/full_500/stores_ss/6071bd76.json",
+      "sha256": "7f52900f18c68e7c4dcfb1ec87d2afde52eba8db393f0905d050de1a7c1f2a54"
+    },
+    {
+      "path": "results/full_500/stores_ss/60bf93ed.json",
+      "sha256": "2e85c3e653c0591850e2c84606f5a6b387325830d04cd3aa2066037d6b122d3c"
+    },
+    {
+      "path": "results/full_500/stores_ss/60bf93ed_abs.json",
+      "sha256": "de2d915ef2907d89d383669493b1dee14e7ddd34f1c6d5cf4d8f5463c0965816"
+    },
+    {
+      "path": "results/full_500/stores_ss/60d45044.json",
+      "sha256": "152275c106d1ede9be16061c57d5c5c43fe3ff0792371b8fda75eec0f6ad38f8"
+    },
+    {
+      "path": "results/full_500/stores_ss/618f13b2.json",
+      "sha256": "487158b9b0a2be60c7912097925f60e7b4888a5822cd3003852c4df6793b0033"
+    },
+    {
+      "path": "results/full_500/stores_ss/61f8c8f8.json",
+      "sha256": "a18d9185380bc90a6d40f01bb8da290f0704c5543446c6d210c9c2fe02e543c4"
+    },
+    {
+      "path": "results/full_500/stores_ss/6222b6eb.json",
+      "sha256": "61966786f1834bd5a4382295d7c6492ce910cd23df031ef7ed5f2dee81508870"
+    },
+    {
+      "path": "results/full_500/stores_ss/6456829e.json",
+      "sha256": "2c6cb9e527f28541221de03eaeed049c15c6d9ee7a17a3e68b3a67d5a5a73a8d"
+    },
+    {
+      "path": "results/full_500/stores_ss/6456829e_abs.json",
+      "sha256": "6d744d2b581b8c09b3e66c07ce475bbf7026a098bc943585412fb9d28a99743f"
+    },
+    {
+      "path": "results/full_500/stores_ss/65240037.json",
+      "sha256": "453ad3a449fef252eb3745b54ff5a11075f2c3ad76c4c3ad49cf3345d3ca52a9"
+    },
+    {
+      "path": "results/full_500/stores_ss/6613b389.json",
+      "sha256": "d7acf10788571080b2a1c8a4e347498b1c88507a8a1d2d22ddd8c4b0c980f930"
+    },
+    {
+      "path": "results/full_500/stores_ss/66f24dbb.json",
+      "sha256": "d2a6eb56ad5db3c156fd7037cf6d34b4cfe462e6af49f041048b55815410bb38"
+    },
+    {
+      "path": "results/full_500/stores_ss/67e0d0f2.json",
+      "sha256": "ac269ba0a6078000fd8e4bfa2661c1b9f923fa6292ea02edb23dde2f688e6725"
+    },
+    {
+      "path": "results/full_500/stores_ss/681a1674.json",
+      "sha256": "a4e6311c320b207e197364da51fa385967d978825253314aa5faf6cbca9443ca"
+    },
+    {
+      "path": "results/full_500/stores_ss/69fee5aa.json",
+      "sha256": "d9893be424b32725c63adb49590600fe29ff00a90c09d6ab120c019bb6845abe"
+    },
+    {
+      "path": "results/full_500/stores_ss/6a1eabeb.json",
+      "sha256": "fa545c508b9e6f8bed8fd2a31642a9e1f96aa07e3c5f28a275f43af5162589cd"
+    },
+    {
+      "path": "results/full_500/stores_ss/6a27ffc2.json",
+      "sha256": "2418129fe9d354114ef8c843b69d023f064eb541d9c6d57427cce63682e743e4"
+    },
+    {
+      "path": "results/full_500/stores_ss/6ade9755.json",
+      "sha256": "5e75a2b8fc682d5af43e32cd8cb8db42a18c5241b12da0387a571a6f767d39a6"
+    },
+    {
+      "path": "results/full_500/stores_ss/6ae235be.json",
+      "sha256": "be6c869254c9f77ec115225459c39e4a062b5f0c3feaef0bd885748fe9e339df"
+    },
+    {
+      "path": "results/full_500/stores_ss/6aeb4375.json",
+      "sha256": "5e97abd97863d5582a5b9dc35e8a921db91a09eb0c70b15f00e4565af5b2ba25"
+    },
+    {
+      "path": "results/full_500/stores_ss/6aeb4375_abs.json",
+      "sha256": "c637ddb43d1045a9180e1c157cab24ca2dd077ea72559fa7c1e90b67c99b23a5"
+    },
+    {
+      "path": "results/full_500/stores_ss/6b168ec8.json",
+      "sha256": "e67b11ebca3a2362ea98ad6d252d23add452df3c6c34efd20d141cbdbf658103"
+    },
+    {
+      "path": "results/full_500/stores_ss/6b7dfb22.json",
+      "sha256": "a37b48528f64b7b81b187423c8ce073fcfe329737d690fcafbc07d6a59dcb178"
+    },
+    {
+      "path": "results/full_500/stores_ss/6c49646a.json",
+      "sha256": "6ef30ff0b5161079671ace18ba108026dad02187fa688257fe8d2340cfe49bc3"
+    },
+    {
+      "path": "results/full_500/stores_ss/6cb6f249.json",
+      "sha256": "72c165a28bc535a7ad14566e7b8788be6b773641508599989bde187344fffa05"
+    },
+    {
+      "path": "results/full_500/stores_ss/6d550036.json",
+      "sha256": "da0b15701548f775b23f765e40a24e8aeadf8f7d7945363294426e4e7893c319"
+    },
+    {
+      "path": "results/full_500/stores_ss/6e984301.json",
+      "sha256": "fcff23cded4740724a8046e9923ff4240323d4376805c112a49f553e42399222"
+    },
+    {
+      "path": "results/full_500/stores_ss/6e984302.json",
+      "sha256": "00fd0ce8345557fe6d3e0e713fcff8952e32161240f05d4a0195828751e07922"
+    },
+    {
+      "path": "results/full_500/stores_ss/6f9b354f.json",
+      "sha256": "e946ebb5e88d62347bb1176afa74128e45915a712a84bc43cc4b302567e8ea3c"
+    },
+    {
+      "path": "results/full_500/stores_ss/7024f17c.json",
+      "sha256": "4c8c52a13d1e390a20679b22ca063016eaeb5f15a5246a1eaac7ce463c2b00ca"
+    },
+    {
+      "path": "results/full_500/stores_ss/70b3e69b.json",
+      "sha256": "4a1c417f9c2f96b07b471293a605de10ac0b5c07ca13e113737b2808ed6b17a6"
+    },
+    {
+      "path": "results/full_500/stores_ss/71017276.json",
+      "sha256": "b5b80c089dc86ead3e6ae3bf1ed4a51d396c18aed395b8b6c202768787b0ea55"
+    },
+    {
+      "path": "results/full_500/stores_ss/71017277.json",
+      "sha256": "117981227c002df96390a61713d1bacf7e76bd6d07abaed643fb7306a11770d2"
+    },
+    {
+      "path": "results/full_500/stores_ss/71315a70.json",
+      "sha256": "6370e2944d857e573a87ed33b86655f82b285632e2931de84c95751187f14697"
+    },
+    {
+      "path": "results/full_500/stores_ss/7161e7e2.json",
+      "sha256": "947b4cc3f3fcfb611c590289f49815f3e4442ee718d82bfa6f81b063c026aaf9"
+    },
+    {
+      "path": "results/full_500/stores_ss/71a3fd6b.json",
+      "sha256": "b61692fe49566537fd78d3bb69fee8927a021eae9b6cbbd71d92080e1fa3072b"
+    },
+    {
+      "path": "results/full_500/stores_ss/720133ac.json",
+      "sha256": "1ac69ea69a3e3e813a70558766735c8966c58d4b9de762c9f092b855a471be57"
+    },
+    {
+      "path": "results/full_500/stores_ss/726462e0.json",
+      "sha256": "a5f522ab0603361b93c72b5ef8c4616aa6bf3c50ad18dbd4629119edd8cf294a"
+    },
+    {
+      "path": "results/full_500/stores_ss/72e3ee87.json",
+      "sha256": "29a62f9b4ba654a411c7305c879285749da8394f8971e20b89a831a7e0043fbf"
+    },
+    {
+      "path": "results/full_500/stores_ss/73d42213.json",
+      "sha256": "1af376f2cfefa4f3cc443db7d308a5d50fb38e8a97590e9407e374c6cd413687"
+    },
+    {
+      "path": "results/full_500/stores_ss/7401057b.json",
+      "sha256": "5d94d1149a16e917b3565c430764d4fe23b72ec69967415d2025d2c8be7fa04a"
+    },
+    {
+      "path": "results/full_500/stores_ss/7405e8b1.json",
+      "sha256": "d0a27923d3ab7900d1ad24134cf3ff564a5d1e6c714c6a6bd254c9b7a2ab96b9"
+    },
+    {
+      "path": "results/full_500/stores_ss/7527f7e2.json",
+      "sha256": "a378bed7e18773110c0d0b5a713114ed8b6077316204815d6725a5260e5be949"
+    },
+    {
+      "path": "results/full_500/stores_ss/75499fd8.json",
+      "sha256": "c416ad79bf15d7ca23da896271bf4ba003ec5d8de8bfbe141ce61900f31fa5a5"
+    },
+    {
+      "path": "results/full_500/stores_ss/75832dbd.json",
+      "sha256": "2a14f2d86a8bf834984d4e30dcff56307e0a427605b1316158ef14af8ebee048"
+    },
+    {
+      "path": "results/full_500/stores_ss/75f70248.json",
+      "sha256": "86530dd35791bf6ecacc05902b5232729a37cfeede279825f680410a7bc119b3"
+    },
+    {
+      "path": "results/full_500/stores_ss/76d63226.json",
+      "sha256": "731fb3f3bdacb7fcbb9a5abc665d495fa81b830e0134a85f9857dcb0d7edcbbe"
+    },
+    {
+      "path": "results/full_500/stores_ss/778164c6.json",
+      "sha256": "41a3dedb61168bb1acd93262d5b7084cfe2e34cf0b5f5b9bef42976424fe9323"
+    },
+    {
+      "path": "results/full_500/stores_ss/77eafa52.json",
+      "sha256": "56b839660bac869a9bf5a9c7709629f2feed455726230eb696fe88cbcd02a84f"
+    },
+    {
+      "path": "results/full_500/stores_ss/7a87bd0c.json",
+      "sha256": "9633a0d7911130791639fa589ca5817633ad115182a8bd469dd4383d38f15d3a"
+    },
+    {
+      "path": "results/full_500/stores_ss/7a8d0b71.json",
+      "sha256": "885c363833b697977567255c6122e4949400e065fbd8858867cb863ba069b050"
+    },
+    {
+      "path": "results/full_500/stores_ss/7e00a6cb.json",
+      "sha256": "f19170ae02b6134726b0041175621bf9dd2d9bd789cf4e0a3f955b5c791ae5de"
+    },
+    {
+      "path": "results/full_500/stores_ss/7e974930.json",
+      "sha256": "5ed03fe873a149254b707ad9a97dee2e114b766e46d83574ec67711d71f60d43"
+    },
+    {
+      "path": "results/full_500/stores_ss/8077ef71.json",
+      "sha256": "098b8853630f9af8b0d4351649759b8db9820b61ec309d03694371da39615832"
+    },
+    {
+      "path": "results/full_500/stores_ss/80ec1f4f.json",
+      "sha256": "cb4376c289c173c682c4ab0deb1e58811b8d5e433a2ec21340f531db42572925"
+    },
+    {
+      "path": "results/full_500/stores_ss/80ec1f4f_abs.json",
+      "sha256": "7f84098c41322131fd1272b91b6f34eb3a6e9f7841e6ea5e5bfc4a5fad4cf192"
+    },
+    {
+      "path": "results/full_500/stores_ss/81507db6.json",
+      "sha256": "6e46fbae2f06465882b50d53a76705175bb7c09d1d6e92f8775e538fc94ca29c"
+    },
+    {
+      "path": "results/full_500/stores_ss/830ce83f.json",
+      "sha256": "0392e622a2b58b5bceac74afda8920138fb0a33812a40002f5214478f048d1f6"
+    },
+    {
+      "path": "results/full_500/stores_ss/8464fc84.json",
+      "sha256": "bd93e5f673d572d2aa96b27e9fe6f9a0251ca5dbfaa7797187f2cdd65c874893"
+    },
+    {
+      "path": "results/full_500/stores_ss/852ce960.json",
+      "sha256": "580ced0df9831c25e6bd2871adb83c7dbbb4710bd39fdb128c34489ad9c7f67d"
+    },
+    {
+      "path": "results/full_500/stores_ss/853b0a1d.json",
+      "sha256": "3276ce0225c53fdba9be2a72732ea1ec5bb0c9ab8bc0898a754f92c223e36b23"
+    },
+    {
+      "path": "results/full_500/stores_ss/8550ddae.json",
+      "sha256": "4720811e85918a1e9159aa5967cb1f272fc765e9b9a69fb165a8d1fbde2b4026"
+    },
+    {
+      "path": "results/full_500/stores_ss/85fa3a3f.json",
+      "sha256": "810cf99b1fab9a0fc96fb5e892576d6071938bfa3cec225162b3eaa93cbe8f16"
+    },
+    {
+      "path": "results/full_500/stores_ss/86b68151.json",
+      "sha256": "5eafa7d7699b303a4185e9caa56d5dd4650616b3b6794f8d9bc8e1b24675854f"
+    },
+    {
+      "path": "results/full_500/stores_ss/86f00804.json",
+      "sha256": "2f70536783736bc031472940a3d692ac7874b9392b289311109799053cf347a9"
+    },
+    {
+      "path": "results/full_500/stores_ss/8752c811.json",
+      "sha256": "3f99e0784cc08cc1e81d36b8933777e1e6f8b71b72423a9b1154659837b869df"
+    },
+    {
+      "path": "results/full_500/stores_ss/87f22b4a.json",
+      "sha256": "45aef0d101f42b9dcc860a12bb65b80ac919ee6e60b52109bea75971d21f843f"
+    },
+    {
+      "path": "results/full_500/stores_ss/88432d0a.json",
+      "sha256": "3fcb99ee30780c19a1d0f81c1231660302b8c3f35ea770d590d529c3a77b321f"
+    },
+    {
+      "path": "results/full_500/stores_ss/88432d0a_abs.json",
+      "sha256": "471985c2f36b3d8b2bc6d2938449e6d6d9bffe732de8b09a454415da086d2e35"
+    },
+    {
+      "path": "results/full_500/stores_ss/89527b6b.json",
+      "sha256": "91777529a6c4bb091b8313fd7f4d3e457a1e5a0cf499bd75978262be691efea6"
+    },
+    {
+      "path": "results/full_500/stores_ss/8979f9ec.json",
+      "sha256": "c1cf537eadf7d983c5d3163539d559e900b39109bc119985a6ef63495e476e54"
+    },
+    {
+      "path": "results/full_500/stores_ss/89941a93.json",
+      "sha256": "18dc7cdf88b1501e3a56371b883eeb4c9158dc8166871c36327dd8b8e968b776"
+    },
+    {
+      "path": "results/full_500/stores_ss/89941a94.json",
+      "sha256": "b319149732e3858560924a756ae25c3b2bc39a9c347c41aa0d64263a0dc78122"
+    },
+    {
+      "path": "results/full_500/stores_ss/8a137a7f.json",
+      "sha256": "b0e6cd4bb791244886ef80028bfde957746d6606a692af0724627af68283a176"
+    },
+    {
+      "path": "results/full_500/stores_ss/8a2466db.json",
+      "sha256": "1eae0353c33ec24e552f91a8f7093c816e52e6a7caa6197759c8cbf2a117074c"
+    },
+    {
+      "path": "results/full_500/stores_ss/8aef76bc.json",
+      "sha256": "c957a63f6501e771ae5883bed22b545e2f14bec013b706aa5b357d2f54237b49"
+    },
+    {
+      "path": "results/full_500/stores_ss/8b9d4367.json",
+      "sha256": "aea60cffb7994e4652126e539f10be90992028a740be4ade97db008df8f4b1e1"
+    },
+    {
+      "path": "results/full_500/stores_ss/8c18457d.json",
+      "sha256": "9213ea4822a9a83f35dd6a28e9a67cad98513b4eb94a55fe9a00db5bd7817871"
+    },
+    {
+      "path": "results/full_500/stores_ss/8cf4d046.json",
+      "sha256": "9fdfc3d7f7bc6f7fba19e5790ad254dbcf67e83bad67cefff715bdd92b9071a0"
+    },
+    {
+      "path": "results/full_500/stores_ss/8cf51dda.json",
+      "sha256": "760eb3f1458d452b961c49c266b6d43df1464466f22bb0ad434cb949170e1184"
+    },
+    {
+      "path": "results/full_500/stores_ss/8e91e7d9.json",
+      "sha256": "2789d5482653961e56de4835f12b74969268311d85ca0473767e5a0a926229b2"
+    },
+    {
+      "path": "results/full_500/stores_ss/8e9d538c.json",
+      "sha256": "9d790cf9e98df4056410a3711efb9ac1576665447af0ab1dcffbfe74348d9b0f"
+    },
+    {
+      "path": "results/full_500/stores_ss/8ebdbe50.json",
+      "sha256": "510b524665b1a13be9d6186c8ec40131b741cb3ef9fd1b0a1736a76b0e000e62"
+    },
+    {
+      "path": "results/full_500/stores_ss/8fb83627.json",
+      "sha256": "dea7e8ea19a3f749be8d779e4d732ffaafda8e5c95610667b32c93d95d2c4cfe"
+    },
+    {
+      "path": "results/full_500/stores_ss/91b15a6e.json",
+      "sha256": "fc1bc7173c6c8b321fc8b63701d2c11e854cdc6053154c6e7af49b0ac6816bec"
+    },
+    {
+      "path": "results/full_500/stores_ss/92a0aa75.json",
+      "sha256": "98c9c03b18d882095438226193ff50f3a82c7a45cb6bc485767c6a58adc3289d"
+    },
+    {
+      "path": "results/full_500/stores_ss/945e3d21.json",
+      "sha256": "a3ed3445abd03a415e5ef1ad8fbb145c842f090eae985ad64720ac8ec2e78fca"
+    },
+    {
+      "path": "results/full_500/stores_ss/94f70d80.json",
+      "sha256": "88af74fc4a29b83f8846a26b1407c613044bf695a9df2fcae8207fe9a7fd89d9"
+    },
+    {
+      "path": "results/full_500/stores_ss/95228167.json",
+      "sha256": "a63c7719a20811d8e3a07b82a8e626c847c149fc241617d20efdb23cbc2892a4"
+    },
+    {
+      "path": "results/full_500/stores_ss/95bcc1c8.json",
+      "sha256": "3221f134e440d2b77679af707504629b59303b302ac4f1f7a66125dadf73e6e3"
+    },
+    {
+      "path": "results/full_500/stores_ss/982b5123.json",
+      "sha256": "5a784e143c2feb352580bf41ca0c2d509936f1d7a4d76fa85c738b837e1b0431"
+    },
+    {
+      "path": "results/full_500/stores_ss/982b5123_abs.json",
+      "sha256": "9261b7fb2108f59fe0f3786cb18cf77758f504712c9eb9d8c3305873190b705f"
+    },
+    {
+      "path": "results/full_500/stores_ss/993da5e2.json",
+      "sha256": "858d0a10f3235e4964e8a45a2c4b49904f7d7ac176d36536883bfe3ea335d748"
+    },
+    {
+      "path": "results/full_500/stores_ss/9a707b81.json",
+      "sha256": "66c04ffef86455f0bb30e79920563cc159ad522ea2fff0c4be54836f6379ba2b"
+    },
+    {
+      "path": "results/full_500/stores_ss/9a707b82.json",
+      "sha256": "5163f533059be2aa2b4602c869d7c1ed885baf4854a6c39a656b95ec4a8cd42a"
+    },
+    {
+      "path": "results/full_500/stores_ss/9aaed6a3.json",
+      "sha256": "06381a8548d356f754c0e3ef45636ffd9e92bde675796b85e5ddb7d8f7f292ee"
+    },
+    {
+      "path": "results/full_500/stores_ss/9bbe84a2.json",
+      "sha256": "448c3d6c55616632b9de660ea6e6a2e67a765701a0c1e934468d3f5d535d1384"
+    },
+    {
+      "path": "results/full_500/stores_ss/9d25d4e0.json",
+      "sha256": "9d3e29b7c51a7ee514edbd15f122985198f98864fc6f471eb32c4efb1ff305e5"
+    },
+    {
+      "path": "results/full_500/stores_ss/9ea5eabc.json",
+      "sha256": "395b434832f6e90bc82cfc4301c192f8f125f3b28b8afe857046527f619fb527"
+    },
+    {
+      "path": "results/full_500/stores_ss/9ee3ecd6.json",
+      "sha256": "16bb885b0e9ac87ef8049146b5d59cf8ef0aad9d869f830bb0f60508c89dc63c"
+    },
+    {
+      "path": "results/full_500/stores_ss/a06e4cfe.json",
+      "sha256": "a636b07560ffbd6cde0de1609bdb58785904c71c8b136d3b673c1697259676b4"
+    },
+    {
+      "path": "results/full_500/stores_ss/a08a253f.json",
+      "sha256": "a8e02eed915b1eb0094956d5d0991d5b671763ac361b66fb96f370a715f2a16b"
+    },
+    {
+      "path": "results/full_500/stores_ss/a11281a2.json",
+      "sha256": "c58a373319ecab6f4eafd54251e1878fc56917586bb3a2ca281c84092cb0cb09"
+    },
+    {
+      "path": "results/full_500/stores_ss/a1cc6108.json",
+      "sha256": "108d2c744ab6fd6040781731d8f105b67b9f8db4b14553ab3a5b8d10c1182ea2"
+    },
+    {
+      "path": "results/full_500/stores_ss/a1eacc2a.json",
+      "sha256": "50a270596160162e0985f52d0cd4c79dc6b0d66e0be62dc1aaa65e98eee7c3a1"
+    },
+    {
+      "path": "results/full_500/stores_ss/a2f3aa27.json",
+      "sha256": "efa40a2fe2e2cf7c0be11bd2aa3b27c7d33d42da2558cec638f659e4c7f86ad0"
+    },
+    {
+      "path": "results/full_500/stores_ss/a3045048.json",
+      "sha256": "5bfa0a34a0c6e2642498a50e9370ef3a6bda1cbd30203a6bc613e6716a295bc2"
+    },
+    {
+      "path": "results/full_500/stores_ss/a3332713.json",
+      "sha256": "cef53de1edbcb9c90f3ae5fc56cc1697f6a10b6918de4d3ef9eb014859c49d97"
+    },
+    {
+      "path": "results/full_500/stores_ss/a346bb18.json",
+      "sha256": "ce72eedd7c0330e45f19255104e2f05e07a31c1deacef1d680f68ca7903e8d64"
+    },
+    {
+      "path": "results/full_500/stores_ss/a3838d2b.json",
+      "sha256": "4abb34b1feb91e89bef1c3689d942acfeb05871cea44feeff561afd8f22e1bf8"
+    },
+    {
+      "path": "results/full_500/stores_ss/a40e080f.json",
+      "sha256": "da3a4f0cf7e441d57f32f193328ab6d28c048c08f9234e6723c2833531fda27d"
+    },
+    {
+      "path": "results/full_500/stores_ss/a4996e51.json",
+      "sha256": "ababdc714188a954c68f366e33cbe936310e24ef057485a305e39f5f05b164ec"
+    },
+    {
+      "path": "results/full_500/stores_ss/a82c026e.json",
+      "sha256": "e616ec52bf5ac7b826ca81eb80e29e7c5097d435d35661c95c1f1aade0e90e67"
+    },
+    {
+      "path": "results/full_500/stores_ss/a89d7624.json",
+      "sha256": "514bc64991ed8343b4b438032d9a71578759873cd334e33898d49ea224badceb"
+    },
+    {
+      "path": "results/full_500/stores_ss/a96c20ee.json",
+      "sha256": "a14928e68593f8ca7cac4e33abf9bb061e22b4d2c8d0bec220f52792c6dc406a"
+    },
+    {
+      "path": "results/full_500/stores_ss/a96c20ee_abs.json",
+      "sha256": "cd2acb3453258236bc281b6e9b72a70cc240b7962056d9e24767056e730c7338"
+    },
+    {
+      "path": "results/full_500/stores_ss/a9f6b44c.json",
+      "sha256": "5169658d28ce616b2666a44c8254569a6d49c23c60d78a8513c142ee32af10a6"
+    },
+    {
+      "path": "results/full_500/stores_ss/aae3761f.json",
+      "sha256": "acb01d94144808578e86197d79a1d79195a85a842060c86dce5a2d126ab5d77e"
+    },
+    {
+      "path": "results/full_500/stores_ss/ac031881.json",
+      "sha256": "96e8c4bcad6e3e67061c3d66749669f2197635a6218b71d1360c50a622629ae8"
+    },
+    {
+      "path": "results/full_500/stores_ss/ad7109d1.json",
+      "sha256": "eee3f74ce4ab52c97f917a416f8386815e5e1619eb6e5b4d78db27090958ec73"
+    },
+    {
+      "path": "results/full_500/stores_ss/af082822.json",
+      "sha256": "6c040e5e27935739985fd1b7c9510ca17b0d247cc122dc253aaa8be9cf47bc66"
+    },
+    {
+      "path": "results/full_500/stores_ss/af8d2e46.json",
+      "sha256": "9b5f8af4a112f2d5b3556b9641053fdd8f23ef5a6af2df27486bbdc0791708f9"
+    },
+    {
+      "path": "results/full_500/stores_ss/afdc33df.json",
+      "sha256": "5f2fa86444997f67ec233cd4996c3c8c27dd6e6a06ea80bfbb7399e366013f61"
+    },
+    {
+      "path": "results/full_500/stores_ss/affe2881.json",
+      "sha256": "e4dd83b2d141178c29bf5da35930b3047cad6b0217c3f56fbb66bc2fa5d4bd68"
+    },
+    {
+      "path": "results/full_500/stores_ss/b01defab.json",
+      "sha256": "267e873d016948478ea36d31e089bc1a13a6a93c7f8386ce4d3f4a745fad18cc"
+    },
+    {
+      "path": "results/full_500/stores_ss/b0479f84.json",
+      "sha256": "2ca391e8735de15670c75bb33bd8344e932e1c150cec442de46048f86a79b293"
+    },
+    {
+      "path": "results/full_500/stores_ss/b29f3365.json",
+      "sha256": "5c87ad95d9ddcef303bebe4910ffd947a7b434dbd3781cebd0c441b27a1934cf"
+    },
+    {
+      "path": "results/full_500/stores_ss/b320f3f8.json",
+      "sha256": "8f565bd1e0af9286292d19424a8df5504cf99a705d42ddadae2260cec738571d"
+    },
+    {
+      "path": "results/full_500/stores_ss/b3c15d39.json",
+      "sha256": "1fe8a40009f04072f2b8cfed9ae060f55eda286d655f7e450e2e4af6bcafba7c"
+    },
+    {
+      "path": "results/full_500/stores_ss/b46e15ed.json",
+      "sha256": "999b75a57f1de4346115812d859a27731fc5bc99a0f989f768f17bcacc484b30"
+    },
+    {
+      "path": "results/full_500/stores_ss/b46e15ee.json",
+      "sha256": "872a19b6c36bef6c91f31a366e75d9147e770ac6bacce826f943bb9355f1016e"
+    },
+    {
+      "path": "results/full_500/stores_ss/b5ef892d.json",
+      "sha256": "b7d9bdb3bb967afff3617ab10616bd58ae9ed31cb092d8fc8d22feb9a180c388"
+    },
+    {
+      "path": "results/full_500/stores_ss/b6019101.json",
+      "sha256": "2ab2c17591af70251688e190f9418571261897dcdf1b8cfb41a7bcb4c3bebea0"
+    },
+    {
+      "path": "results/full_500/stores_ss/b6025781.json",
+      "sha256": "a94860cad592f87aa1d68b24ba6c7c66cd74ccf5e9531bdd2d6f1130c342831e"
+    },
+    {
+      "path": "results/full_500/stores_ss/b759caee.json",
+      "sha256": "64c8f20ef6d36821ad96dab472fd95b3d494e2029e0f8eff89d9f1499490ff6b"
+    },
+    {
+      "path": "results/full_500/stores_ss/b86304ba.json",
+      "sha256": "b680cdc66a06ed9fee692867af1de22b5e6ee3e19ce2e46ae9d3f2d8e47a256a"
+    },
+    {
+      "path": "results/full_500/stores_ss/b9cfe692.json",
+      "sha256": "872db52c8e35d3a6b80153cff2bab52978f225db5bcd69f54c32d79211d1605b"
+    },
+    {
+      "path": "results/full_500/stores_ss/ba358f49.json",
+      "sha256": "c1e5b01c37b08d99e641cef86a9ef71e3c6662f07edd75257bfbf6039bfcbc7b"
+    },
+    {
+      "path": "results/full_500/stores_ss/ba358f49_abs.json",
+      "sha256": "abf3ed4568c6dc16e56bae2730a170152d6eaeb689e452da6777956924b7eac4"
+    },
+    {
+      "path": "results/full_500/stores_ss/ba61f0b9.json",
+      "sha256": "837f37ff8766ba3b7a3982afc1fdd110f5e277405568329010e9063e01776b60"
+    },
+    {
+      "path": "results/full_500/stores_ss/bb7c3b45.json",
+      "sha256": "7404097010255b87e6f3c4cfb13206eedb435dcec55133c083c7f2e61c3434e6"
+    },
+    {
+      "path": "results/full_500/stores_ss/bbf86515.json",
+      "sha256": "d8f6ffec01d028275ffa55b9ee0b70ef81b39d5774ae4072879f8df6e64d44c1"
+    },
+    {
+      "path": "results/full_500/stores_ss/bc149d6b.json",
+      "sha256": "c46809458fa3a0e2d1a4530147e2af9fc6913985761d789d5d85a475986e1674"
+    },
+    {
+      "path": "results/full_500/stores_ss/bc8a6e93.json",
+      "sha256": "7acd075d161d06eeef263d70535393d21f4a7ac74bed995479709419a6d4b371"
+    },
+    {
+      "path": "results/full_500/stores_ss/bc8a6e93_abs.json",
+      "sha256": "3e549a56541dd9118d196103fdf58b04e105c132333b5276ac4e5143a802b8f9"
+    },
+    {
+      "path": "results/full_500/stores_ss/bcbe585f.json",
+      "sha256": "451a13fdeb0c9e1c29916cca0451e46275646a65d3483c8099dbb47505b29ccb"
+    },
+    {
+      "path": "results/full_500/stores_ss/bf659f65.json",
+      "sha256": "4bb3cd045d45296e77d7963eac1513cfef7c70213aead0b141e955c0b6c9457f"
+    },
+    {
+      "path": "results/full_500/stores_ss/c14c00dd.json",
+      "sha256": "cc7cafda618db23da9050d2c99f5aca908c16833f514ab192c07686ce16238ea"
+    },
+    {
+      "path": "results/full_500/stores_ss/c18a7dc8.json",
+      "sha256": "8262f86ca3c9f6beff5db79797edcf31161cb051bfbf99abdac89fdf25683426"
+    },
+    {
+      "path": "results/full_500/stores_ss/c19f7a0b.json",
+      "sha256": "00f564b306ba52a3d06051a561f0766ce47e2369dea00100db71fdcd70afc1ad"
+    },
+    {
+      "path": "results/full_500/stores_ss/c2ac3c61.json",
+      "sha256": "eb58a52f4a66861ea0a438fbf2e915ee491b432fe3844ac0f5f93a0db76b42c1"
+    },
+    {
+      "path": "results/full_500/stores_ss/c4a1ceb8.json",
+      "sha256": "cb403f44fa7aa052f60ba6d9b7729d642bf5f03f09e957329c13b809fcdca057"
+    },
+    {
+      "path": "results/full_500/stores_ss/c4ea545c.json",
+      "sha256": "fea9d53843387af47eea9636883ee235db5580e24e2bbc437bb13273543b4568"
+    },
+    {
+      "path": "results/full_500/stores_ss/c4f10528.json",
+      "sha256": "b9e9135c9c0cfe8f1d2077d4c14f765cd39c7960f48480da2197e79d06b38e22"
+    },
+    {
+      "path": "results/full_500/stores_ss/c5e8278d.json",
+      "sha256": "95b27e2c90444fdaa1ff8cc8e89c701888b54d4d777bd6abebadf88eceec8cf8"
+    },
+    {
+      "path": "results/full_500/stores_ss/c6853660.json",
+      "sha256": "6a3f1a3f6d91a1fb186797419e6c8683529e0605329e12deca72baf135222d46"
+    },
+    {
+      "path": "results/full_500/stores_ss/c7cf7dfd.json",
+      "sha256": "f04e01accd7677fbd4bce4e28709230e8fc7e422de0e2d2a73e58ba6049ca756"
+    },
+    {
+      "path": "results/full_500/stores_ss/c7dc5443.json",
+      "sha256": "8c7697685c5f2b781d8220c3d72ee02832a2b65a0d58f4ccf2cbc31f88dcb72a"
+    },
+    {
+      "path": "results/full_500/stores_ss/c8090214.json",
+      "sha256": "b83f74ba55d6313222bca3ab304ebfb496b9803245e63eed99ba64c4faad1bcd"
+    },
+    {
+      "path": "results/full_500/stores_ss/c8090214_abs.json",
+      "sha256": "9bbcf92316f43e2646ea35a782042c1ec0614efff0308d7e6a35b97c6606c111"
+    },
+    {
+      "path": "results/full_500/stores_ss/c8c3f81d.json",
+      "sha256": "630db23f821ee124fc2b50bbf560f86c0b69b9a4584ae047d47e5db789eef601"
+    },
+    {
+      "path": "results/full_500/stores_ss/c8f1aeed.json",
+      "sha256": "3516ed65e3d9f5596e9f8acfb88d14cd5356fe8c0312e2a79b95a439be8e272a"
+    },
+    {
+      "path": "results/full_500/stores_ss/c960da58.json",
+      "sha256": "0685c0214d0cdfcd26065bde877362ba68fbf5e9df7add959491126f9c6fc345"
+    },
+    {
+      "path": "results/full_500/stores_ss/c9f37c46.json",
+      "sha256": "fce4f2410dffc08e34596d461e33a35d3755def7f08476e82f81ae84c620e5f1"
+    },
+    {
+      "path": "results/full_500/stores_ss/caf03d32.json",
+      "sha256": "e89d9bbfe5ea99d177d27ddc7775b31eccf09921260d601b49bc96a224d7a9d1"
+    },
+    {
+      "path": "results/full_500/stores_ss/caf9ead2.json",
+      "sha256": "14a82b09941c50765e74110f8e8fad23d2268ea11e01cfae55290661763924e1"
+    },
+    {
+      "path": "results/full_500/stores_ss/cc06de0d.json",
+      "sha256": "54a254a5fb4b1ca0138b10f1a87bc689a6fba197e20d2e89059ec1ebf5ca6b5a"
+    },
+    {
+      "path": "results/full_500/stores_ss/cc539528.json",
+      "sha256": "ed6e1cd4b4bd92566a15960ecf7c39727c9f25d6a5565058da9cdfc9d0214a8d"
+    },
+    {
+      "path": "results/full_500/stores_ss/cc5ded98.json",
+      "sha256": "d73760bd0d9c645ca00c2f53d17a2f79941c1bbae5293cb1d1b1e86c4152f559"
+    },
+    {
+      "path": "results/full_500/stores_ss/cc6d1ec1.json",
+      "sha256": "7580c359ee11a5ae99be488ddad8f27c96117cb9f0782d205635277ad01982ca"
+    },
+    {
+      "path": "results/full_500/stores_ss/ccb36322.json",
+      "sha256": "7e6ff120e860e96074ae78a4c1359263072289521075dddef42ec2cf86e6253b"
+    },
+    {
+      "path": "results/full_500/stores_ss/ce6d2d27.json",
+      "sha256": "fbe7570e9625650aa0f76dfe27abc092a8507f4196fb437c4a4d4707c9876d9e"
+    },
+    {
+      "path": "results/full_500/stores_ss/ceb54acb.json",
+      "sha256": "cc1d2840db5b88fcc4e5b2c00adfb67581035ec927d7a62f8a72725189dfb2fc"
+    },
+    {
+      "path": "results/full_500/stores_ss/cf22b7bf.json",
+      "sha256": "81051dc4ef5ae241900afefff12da29475ab82d8c37a4c9df1fa58e85db758bd"
+    },
+    {
+      "path": "results/full_500/stores_ss/d01c6aa8.json",
+      "sha256": "e7bc39158193c4b88cb12fcf69372d1f4e7c481692cf75450b5d525a3e8a44b1"
+    },
+    {
+      "path": "results/full_500/stores_ss/d23cf73b.json",
+      "sha256": "d0de7192b7ee6a310843cda13f341473e2c00947594a88784fa46e3458903a75"
+    },
+    {
+      "path": "results/full_500/stores_ss/d24813b1.json",
+      "sha256": "af71a56e6605e16ae6ef708e6151c9abb65b99e374a886680bc18cd72ded1525"
+    },
+    {
+      "path": "results/full_500/stores_ss/d3ab962e.json",
+      "sha256": "358ef1a475bbaaec2676b5fbc068560270a7787413fc375be4e24196f1ffa572"
+    },
+    {
+      "path": "results/full_500/stores_ss/d52b4f67.json",
+      "sha256": "4a6cf82bc8c7e94da259ce2320246d3b4cacd789a226b04e6b87067516d4e9bf"
+    },
+    {
+      "path": "results/full_500/stores_ss/d596882b.json",
+      "sha256": "d09136342e2a65105601c8055daa181d9dda54b9671c25aa9cc2e669fb324919"
+    },
+    {
+      "path": "results/full_500/stores_ss/d6062bb9.json",
+      "sha256": "1837f0ac3816b3708a7982044bf3bf47ac2c757fdfffd3e2a54a8bdf611b3384"
+    },
+    {
+      "path": "results/full_500/stores_ss/d6233ab6.json",
+      "sha256": "89427a0a79e8fcdbcf1a70b1272ddf52c38e6fba85ab9fa6f1e68f98ec1f2df1"
+    },
+    {
+      "path": "results/full_500/stores_ss/d682f1a2.json",
+      "sha256": "932428205f7cb88e372c7e6a52592d76684539743d545ac883d6b9ab11c539a9"
+    },
+    {
+      "path": "results/full_500/stores_ss/d7c942c3.json",
+      "sha256": "5cda6ec2a6aefce4cec9cf861552542704dad8c2f763f42ce5f7ee46f13a124b"
+    },
+    {
+      "path": "results/full_500/stores_ss/d851d5ba.json",
+      "sha256": "95aeb1997218a6e10ba0a7ce91fc79f6ecb3704ff8c0560e55ec9b799ea40441"
+    },
+    {
+      "path": "results/full_500/stores_ss/d905b33f.json",
+      "sha256": "0db33634c06f00bda6cce41fc3b5b36014afe2a1584df94fae105b8956ed28b8"
+    },
+    {
+      "path": "results/full_500/stores_ss/dad224aa.json",
+      "sha256": "7bb2b6ec6d0989cad6fe57b5320d8db729635ae4b12bd8686009869734c95f51"
+    },
+    {
+      "path": "results/full_500/stores_ss/db467c8c.json",
+      "sha256": "9a104ede2a6843f203269a202c57ac0b497ba949486986dba09db1ed27a80d7e"
+    },
+    {
+      "path": "results/full_500/stores_ss/dc439ea3.json",
+      "sha256": "848083dabc005d3a771acc18461e8bda69db3f5e0500934db103f69aa8bcbcf8"
+    },
+    {
+      "path": "results/full_500/stores_ss/dccbc061.json",
+      "sha256": "d65743dbe2f921d70a98f3d84e322a0ad143a29fce06d28b6d2ab08cab7dabd7"
+    },
+    {
+      "path": "results/full_500/stores_ss/dcfa8644.json",
+      "sha256": "7c8d3fcf50db3eea6012fa403ad9dcae7e8e8814d9e919d20d1b3d8e2f06ae9e"
+    },
+    {
+      "path": "results/full_500/stores_ss/dd2973ad.json",
+      "sha256": "0d9a4545c73145a81895f86f192cade6c85cc028905b0849f82b08d5a1c5aa3c"
+    },
+    {
+      "path": "results/full_500/stores_ss/dfde3500.json",
+      "sha256": "eabe9b46e69285de52510a7137ec150f131d9cff83ea19b7a5d2fb422e162ea1"
+    },
+    {
+      "path": "results/full_500/stores_ss/e01b8e2f.json",
+      "sha256": "e77d938e9741649cb415dfe1880000f1bb8fccb0c20f031cd55f3e095ee7aee4"
+    },
+    {
+      "path": "results/full_500/stores_ss/e25c3b8d.json",
+      "sha256": "7d026972d4d3d974b0e538ba36f8dd57c7399a024e26acc0ea368c68d7fd3f92"
+    },
+    {
+      "path": "results/full_500/stores_ss/e3038f8c.json",
+      "sha256": "80466a48a3162b41e93c2d31f1c99a705784999e6c3038140876412024b18725"
+    },
+    {
+      "path": "results/full_500/stores_ss/e3fc4d6e.json",
+      "sha256": "40b24ed5d3145c824e5d9b6f5428ef59bf48f22cc20a41c070ee5cedacf6f57f"
+    },
+    {
+      "path": "results/full_500/stores_ss/e47becba.json",
+      "sha256": "8f771220a7de5450429cc68c7999383e5409c9fd917ffb2cd57c6b85c93e7074"
+    },
+    {
+      "path": "results/full_500/stores_ss/e48988bc.json",
+      "sha256": "8fa2a633758b4ec52349dd4a877f3940b8f755910516a069e5dd1bf324e4d833"
+    },
+    {
+      "path": "results/full_500/stores_ss/e493bb7c.json",
+      "sha256": "dd09473d0ce0452c6f03b1b678a6f61aa0422e864a495e9ab90619b3102ea5c4"
+    },
+    {
+      "path": "results/full_500/stores_ss/e4e14d04.json",
+      "sha256": "338f325a2d62b8b01c64e947f9ab519a46185cac520eeb113674ef350b21729b"
+    },
+    {
+      "path": "results/full_500/stores_ss/e56a43b9.json",
+      "sha256": "8f48e1c140ad2d9bb52b13346f2bbcf2f6bdfe9050de53149c748e53e3ac069d"
+    },
+    {
+      "path": "results/full_500/stores_ss/e5ba910e_abs.json",
+      "sha256": "1fdc02ff9234b1d434bc2bd653a30fd26317d059907912b5b7026f18901314f0"
+    },
+    {
+      "path": "results/full_500/stores_ss/e6041065.json",
+      "sha256": "e5aacbbfcd5788e6989dd8a0229e75b58165d13ff5a8c74a7d6af709fd138990"
+    },
+    {
+      "path": "results/full_500/stores_ss/e61a7584.json",
+      "sha256": "1eafa1b344d05ebc40e2302307818919fea18b37fd73d8d05961777fc9304ccc"
+    },
+    {
+      "path": "results/full_500/stores_ss/e66b632c.json",
+      "sha256": "f697069be9a6cf9da6dbbcfb5d0139c25a0cfe7475b928ed47b000f3906488b8"
+    },
+    {
+      "path": "results/full_500/stores_ss/e831120c.json",
+      "sha256": "2ba47c13849f1a8703ef6ee3e9e68233ef937930e54bfa9f6c908430f413e44c"
+    },
+    {
+      "path": "results/full_500/stores_ss/e8a79c70.json",
+      "sha256": "d1dc7a2a80fee2a0032480806d16c791730c2344ffd075f9a5740d166624a104"
+    },
+    {
+      "path": "results/full_500/stores_ss/e9327a54.json",
+      "sha256": "4733b0091994731aa982aea605739393939c8f23f3ff0521999bc6bddf03f693"
+    },
+    {
+      "path": "results/full_500/stores_ss/e982271f.json",
+      "sha256": "857e146dc40a97fb8ed17ad64ac54c3132245c4b4839b7a947123119495dc0ba"
+    },
+    {
+      "path": "results/full_500/stores_ss/eac54adc.json",
+      "sha256": "fbb0f45efc0829760e10e4cefcf8c7bafd05526b721c04f219441de14c827b5e"
+    },
+    {
+      "path": "results/full_500/stores_ss/eac54add.json",
+      "sha256": "2a204f8c5658afe32d37b4ce9bd83a6f490769eb8ee650d05792b0135ffc8d5e"
+    },
+    {
+      "path": "results/full_500/stores_ss/eaca4986.json",
+      "sha256": "e236e0212300fd58a9cf3441b4f238ffa3c8a78dd2b2eb7a7c034fa285adbc6e"
+    },
+    {
+      "path": "results/full_500/stores_ss/eace081b.json",
+      "sha256": "11ecc1d90a1947f5c3bd028ed3e55798c0102959f02fdd4e1679f9d6f4a5b0c0"
+    },
+    {
+      "path": "results/full_500/stores_ss/ec81a493.json",
+      "sha256": "b0542eb95bf1acd04f3c565a9af040be6433aab7a5f04cf7058a3665a91fa783"
+    },
+    {
+      "path": "results/full_500/stores_ss/ed4ddc30.json",
+      "sha256": "e9d51e25b20b35d0fb86a2e7d80f15f567d8967d9b8c8d9b1d5ff833b66ea86d"
+    },
+    {
+      "path": "results/full_500/stores_ss/edced276.json",
+      "sha256": "0a59ae8f117e048453f31d48731b9c26a571215b49f389e0e519a4247d7a598e"
+    },
+    {
+      "path": "results/full_500/stores_ss/edced276_abs.json",
+      "sha256": "a900640c7aa4d863a2fd51e28a484d45d545b4cc751b7520de9c5688c561cb2d"
+    },
+    {
+      "path": "results/full_500/stores_ss/eeda8a6d.json",
+      "sha256": "ba39b0d59377d6a39a813337448c263057729c908d6f6d5add41bcb600b60500"
+    },
+    {
+      "path": "results/full_500/stores_ss/eeda8a6d_abs.json",
+      "sha256": "a361f19331d0990c5a89fc199fcb832a65cc84afae0c709c7adb738d8c44883f"
+    },
+    {
+      "path": "results/full_500/stores_ss/ef66a6e5.json",
+      "sha256": "cc72170ef3d7b72c934a66dbf4bd1e276f07d2c48a084b49d7991e0401cabeb1"
+    },
+    {
+      "path": "results/full_500/stores_ss/ef9cf60a.json",
+      "sha256": "4982264e24dfb7932eee4ad733feb74aa69728324b04e400f8c5dd62fd89685e"
+    },
+    {
+      "path": "results/full_500/stores_ss/efc3f7c2.json",
+      "sha256": "e2fce97291e099a253b3bc97a0e3d85d94f6770730b8891e2e09058477b400f5"
+    },
+    {
+      "path": "results/full_500/stores_ss/f0853d11.json",
+      "sha256": "d086f49866fc5d4ff4fce9fcbce692712739851576acfd3983c35a8e378ae97a"
+    },
+    {
+      "path": "results/full_500/stores_ss/f0e564bc.json",
+      "sha256": "a39dc1bf8c2ebdc694a88ad8514b9201e3fdc0430b7b5ad6318fc87cbb1a135b"
+    },
+    {
+      "path": "results/full_500/stores_ss/f35224e0.json",
+      "sha256": "c07005e0fd5f5cd2fed684e8820b69e412d990d37cf5b06eb5352f67fe2e0a40"
+    },
+    {
+      "path": "results/full_500/stores_ss/f4f1d8a4.json",
+      "sha256": "eec56eb990edc20999ebf5a3a32ec37f1638d87c14322647c3244564f04c6431"
+    },
+    {
+      "path": "results/full_500/stores_ss/f4f1d8a4_abs.json",
+      "sha256": "5ecaaa6b5debaf79dba592c97454c27c3b92872de45e6c7d3bcacd8d7ab8cce0"
+    },
+    {
+      "path": "results/full_500/stores_ss/f523d9fe.json",
+      "sha256": "05d314d50da837f37c3b77d7c251b1138b5aa2742b086c0c5f1ef0bd398da740"
+    },
+    {
+      "path": "results/full_500/stores_ss/f685340e.json",
+      "sha256": "d324d49c920c3d897fd61902b914cb00ffab985d13d4fc17d29f9389f5f6150a"
+    },
+    {
+      "path": "results/full_500/stores_ss/f685340e_abs.json",
+      "sha256": "2ef97e517de05a5cdf733a986bcffed63ed4c539510ad8934aac62efb5f08ad0"
+    },
+    {
+      "path": "results/full_500/stores_ss/f8c5f88b.json",
+      "sha256": "fdd10f14dad0d5a54d29d82450289918db9074939e9390321cdcf42587940b28"
+    },
+    {
+      "path": "results/full_500/stores_ss/f9e8c073.json",
+      "sha256": "fcaaae8513dd6d3ec5a913d6de972aede32b14d3a97e6987050f5df38304c5a6"
+    },
+    {
+      "path": "results/full_500/stores_ss/faba32e5.json",
+      "sha256": "e728aa12a004346cff10be01aed6fe9b279d3d90f4c482124c83cb2b3e3f4c47"
+    },
+    {
+      "path": "results/full_500/stores_ss/fca70973.json",
+      "sha256": "353d6cd4b83b2b5051e9bd762a015129db0cfc11b12c38353d159b1c98cf2b74"
+    },
+    {
+      "path": "results/full_500/stores_ss/fca762bc.json",
+      "sha256": "6db1f50dca5eecefa9c540e00f6d91e8448041e0a6b313dd980c2003ce9fe838"
+    },
+    {
+      "path": "results/full_500/stores_ss/fea54f57.json",
+      "sha256": "5804e9689dbb0f1789bf4262d59ff95a265fcb0310ee5fec9561af2ef55bf4b5"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_0a05b494.json",
+      "sha256": "8fc32a48b7ffec1c0cbbcb4045561f2e295b64cc4b685954db70d1d97791d7f3"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_0b2f1d21.json",
+      "sha256": "725dc1e8e4806268dd2a49283682be6b0c31d0e46217f16aa3347bde1e68e8cb"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_15e38248.json",
+      "sha256": "2890dde3cc26e4838568670cdb3e3eaeca20210e92afb9b54420e80cc8ff1e94"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_18c2b244.json",
+      "sha256": "3cd80a0a02008e49ffd315a85a2bf619288902ec83500adb25b5f4559cc816c6"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_1916e0ea.json",
+      "sha256": "41f0bb23b17c88df82699a4621591095e292adeffac269f9af29c69b6367db89"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_194be4b3.json",
+      "sha256": "e59a48fa9b92e9780bb239d9a8a03c9e064442f1d03505c8ac02c1cd49d246e4"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_1a1dc16d.json",
+      "sha256": "45be75c56df6b141fe4f7982393cd1d57d062a206cc705e80af4985612349068"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_1d4ab0c9.json",
+      "sha256": "a80988e225e157476a22d50ddb581b710b773ee78543e56be83915bf596b6e0b"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_1d80365e.json",
+      "sha256": "0e159cc0d94a3878c7442b4012d0b967f9477f1a1f2b1c57812304083b60b2ef"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_1e4a8aeb.json",
+      "sha256": "ba8c4c004d2792d9e12939f5cf38adaec03ae5cf9de49fd9654fd20ead9d86c4"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_1e4a8aec.json",
+      "sha256": "b80a44b271aa37a1d90d877a37f11f62d381f2ce60a52940b04de9624714652c"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_213fd887.json",
+      "sha256": "b443d9fb071ce601b4abf9b72bd720b47b90ff879b2cf5f39b7521ee8214884a"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_21adecb5.json",
+      "sha256": "103e3d456bb2983742f10f329b1ec9a5e38d7967ed5d5d430e0665c53509ce4c"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_2312f94c.json",
+      "sha256": "bda89cd0ec86665453a4d3405ffd22e42be8cd21e718304c05546e77b0f8e790"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_2487a7cb.json",
+      "sha256": "4f4e7faf778e8af6b0c0223fa381e0213432290d87a82c1479bed8109a7f9455"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_2655b836.json",
+      "sha256": "3bdde66815bfcb51172946a78c06295521889c04b1eefdf64f14dec3db5b5367"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_2ba83207.json",
+      "sha256": "7904d7400a1729d3349aa7d5b453faacf0403cb9abd2ec9b4f5eb90d5a358b5d"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_2c50253f.json",
+      "sha256": "e2fc68253513ea803c5b377791d7d0663c9c3ec9abba581bc7f55d64fb59686a"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_2d58bcd6.json",
+      "sha256": "a8224c45d4591fa5bb5ee95b7a3579b42be671128b21a6b87a729cbc2510067a"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_2f56ae70.json",
+      "sha256": "52f3550c713d0ed6c30d9bb9a4a5b1cfe7a96bff54fa8549e54fd818a3dbf1d6"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_2f584639.json",
+      "sha256": "a1a9828a485592950d61727844b3dcc7ed7d3f230699b70958a8a454bc204ffc"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_2f8be40d.json",
+      "sha256": "f78250db82441f87209d4c70ed0f5ba47957c9387a6af1929e4b6b019f4d99c5"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_2f91af09.json",
+      "sha256": "1c637dc914b42961e6a82268b0402522ac7acbed09d3bb40a8e4dc341549804f"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_31ff4165.json",
+      "sha256": "1960862b28754726510b95f6a92de4ec8984cc8d093c310fde5a47a07f7cd080"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_372c3eed.json",
+      "sha256": "f220caf4eceb555b65f8eeee060d0d7cb591cf813f11013d09ebbced18e95572"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_372c3eed_abs.json",
+      "sha256": "84e20489ea30d4272a8cd25562c670b0ed3a6e247d561fe0cb29abee049b733c"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_385a5000.json",
+      "sha256": "b51210931e058c2d2805c020a291b09b523be53aac206b2fb38aced1b4245e73"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_45189cb4.json",
+      "sha256": "6593dc879e508f4622badc6e1771086cbff5db3a91c5feaa225df8c9c45d65a3"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_468eb063.json",
+      "sha256": "8e83c53457952473964ff9d9156e56b44c5398a332c53144f9db4c71e2b000bd"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_468eb064.json",
+      "sha256": "6db46b216c405e5ecbb5b59888580b47bdaee37cde988d96673ea916efff139e"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_483dd43c.json",
+      "sha256": "94ffe94dea5b109954b42ba7b3cc01896bc37ea5119a48bd8fdc124e6f54ece4"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_4929293a.json",
+      "sha256": "dcd0de33a60773651679cc5b4198b28a4327ff6bf544b5be57a57f0b34ab2521"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_4929293b.json",
+      "sha256": "4d8df6af291d0ca6ac4df07c17d39b7e5011bf5a1f0bb32064a4dcf0ff930141"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_4cd9eba1.json",
+      "sha256": "1ae93e7ae3d7a4bf81094b9de78e5223a05cbeed08ee95f3d536e9d42fa5e1d9"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_4edbafa2.json",
+      "sha256": "574087e925c8ff225e77df0def4f93e9fb121f534c425813f5e8e34ab96b2046"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_4ef30696.json",
+      "sha256": "30096d375375992fd7f6d9baf988c539214a1b5be6807677fb8ace7036b05419"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_4fc4f797.json",
+      "sha256": "652401c4b76353a0933cb194cbf072ed147ff3242960ed7b7bc60f6f3a62ab8f"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_5438fa52.json",
+      "sha256": "ca5ae9c61890021f505c6baa1af8d1961335bcf472fe1daf9c2b2c2e8d121c0d"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_5501fe77.json",
+      "sha256": "94fd1f6d0ff409ff44375b2c90aa7cceb4aad78d885023da7c4dcca15defa739"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_59149c77.json",
+      "sha256": "698cb5d4b32d060aa8492916eacd08f7294bd35b56c06bc46f84cb46a3e1a3c4"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_59149c78.json",
+      "sha256": "1790b8a3bba0850f12f45b95ae57ccdeee6d043444a577f60874e41e63083422"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_59c863d7.json",
+      "sha256": "654a03d7bd83f97c143d8e61b6165f57e2ee7ea2f7d331c83c7f8c2b075a2da3"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_5dcc0aab.json",
+      "sha256": "7f4f67c13a268c95b591a90152cafe3dc510c179fc89b85846ba84c1a12964c4"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_61e13b3c.json",
+      "sha256": "59a0d08e87d3be2530de3da9d442c9b8fc686bf0fef7e8752ac523630cad96f3"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_65aabe59.json",
+      "sha256": "413e2fc898260b17a01160f6aa2fdb013dd506eb284e1009e72e0a515a904000"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_68e94287.json",
+      "sha256": "76b7f3d76db3b218144ba8cc0c29062900c8f9f93cfe1f664b2718dfcca8c1e8"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_68e94288.json",
+      "sha256": "c7ee43c7920a13918be2a6802cea1e2758f997290646e0f9139877e5f08eb88c"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_6dc9b45b.json",
+      "sha256": "e6166c56f0f4df4460b3583c9f56213c8e92bb111f8b0f36976a86b637b6b83c"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_6ed717ea.json",
+      "sha256": "09d83ad083f7263a6fe723d003c7eceb7866aa3212de70e04ee9337174e2299c"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_70e84552.json",
+      "sha256": "6e621a1983e7c653e6b2b9a0b1d5fcc010abe6f80580ec98f4fe196153639fd8"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_70e84552_abs.json",
+      "sha256": "d27c3d7a6228d4690f3763aad5478d15a23ddc64b30a5d60a6d394f47c3e195f"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_731e37d7.json",
+      "sha256": "7f5e495a236520ceaaab628c0f5033b7335f9515bf1b19a2db193b9fc9b1742d"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_74aed68e.json",
+      "sha256": "b92fd141d47061a5a7c85545fdec150d2bf608142a837b67eea2d94d7e6dbd8a"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_76048e76.json",
+      "sha256": "c940fcb0942fb1f5c662faad3018e10411f6459cc1c74b905fd1b222eeedade4"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_78cf46a3.json",
+      "sha256": "e6db64806aa503caed11062355749d04d0f355d430ecde0fd4e71561b8a56287"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_7a0daae1.json",
+      "sha256": "83f03fa2b7168dddec2130b64c549239e1302b9ec40df66916957b5bd16ae2e9"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_7abb270c.json",
+      "sha256": "56ecf12f3d71d2dd53875ad8d52dc10db68bb387a7a7b4858af94274ee677167"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_7bc6cf22.json",
+      "sha256": "59a25ffa1964f2637b8c74e0f8e3bee98b1417b2689efe788a849bb0cec53904"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_7ca326fa.json",
+      "sha256": "aa5cac6ce253273c4bed04052d29c77cab35211e5168f9fa41e9e40183dbbc42"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_7ddcf75f.json",
+      "sha256": "f4d21ae89ae1acb70ad32f26f9153e325edccf71257e6f9939a0663f76712655"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_7de946e7.json",
+      "sha256": "5ae395fe2f3624dc116a1f7938d5dba1ac43794310b3a680603f3d39e7cb4d1a"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_7f6b06db.json",
+      "sha256": "dea13d8f49b47a2e2262d8cd810fdb7609acbd54193c7edd935040a95be744e4"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_7fce9456.json",
+      "sha256": "90b4b1b282d2dbeb0dee591413d9f72a02d764dd142f85ccf34c9b723dcac51d"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_8279ba02.json",
+      "sha256": "974c417ae24f4c7051cc2cf18495a14bf151956ec763485c926d0882b8797500"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_8279ba03.json",
+      "sha256": "cb5dce1a2fc957d9b6d350f0c90737418137144d670890e5116b492a6cb81de5"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_85da3956.json",
+      "sha256": "504b61d5776438808ffa92f8e52919acf5fb700924e8903bc9f5ebf7f3559eaa"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_88806d6e.json",
+      "sha256": "471b188d09e4a40a5a5a8015a6f2c9b846346fade477f2b50010480b129925d3"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_8c8961ae.json",
+      "sha256": "284cdd5a5e6106d7d05b450e528734c16d3406340351bfa31c0d215d724a8669"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_8e165409.json",
+      "sha256": "543173984878efe0fe819098ba8afa5a50e3bced25fcaf078a8c99b53b6abd14"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_93159ced.json",
+      "sha256": "898ced459a79b78c2a8f11fe0bb2f0a73fce8cc873e81980f390e61ef22b8cf8"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_93159ced_abs.json",
+      "sha256": "fcae95d61b3a6b9da0f90c6414dc69275dfa5c31726e5a95b64908c2fc4e2064"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_93f6379c.json",
+      "sha256": "795cdd49a04a50af2315c32f28898d2318cf0920a41d6774f671c3c2eeff3680"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_98f46fc6.json",
+      "sha256": "cdde278e0743cf001f1ae607c0cdf2ba04faf378b2d0dd091193588fea7e5454"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_9a159967.json",
+      "sha256": "891c5100fe93a5d145a632c473177f4713920912b4067e167a28dafeab6e5216"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_a1b77f9c.json",
+      "sha256": "8e14b2e251cd6b53fe815546de35758ca560105e4732da7e10d8cdeb7204598a"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_a2d1d1f6.json",
+      "sha256": "ad5a04ce2179ff2154aae43a5158c2f7d3cdeb6d67931c041fc799e0774cfbc5"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_a56e767c.json",
+      "sha256": "ffdd84e524b6438d75a7f0fefa48a0691214914eb2a64a1e0c35d3820698eed3"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_ab202e7f.json",
+      "sha256": "20ef1013ec2146a85a4070bd414c8d2a2ec489c0601443703a0b9669714a16b0"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_af6db32f.json",
+      "sha256": "b694366be0ba34225e40accadc2f77131f86841983b5dba161d47985fa07d379"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_b0863698.json",
+      "sha256": "49a7b2c5786b7f9e84753aceec26f68a9b088dca080f23f15dd7fb52ab1ec6b3"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_b4a80587.json",
+      "sha256": "cd1bbe6d5a197ee266f988c97c5649786fc0324f14ad3f97b22a61a225bf36d9"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_b5700ca0.json",
+      "sha256": "f954908541f4c75e0adb6423d3832edb32bc2a8572e221209b816cb55bd58aba"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_b5700ca9.json",
+      "sha256": "1725f14f801db7b8ba9cf5a2bebe5edfc50a2dfc54adcaaba6f7d55b90a25e1d"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_c27434e8.json",
+      "sha256": "cc950c3f6a0dc71c7339358a53a7865a26453c38670a45f6d2e78f02264c55d5"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_c27434e8_abs.json",
+      "sha256": "03f54ad28e68afd6f7a2f9dc3e80f82b728d19fb6ebad850ba603c1bca7d1cd0"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_cd90e484.json",
+      "sha256": "78d6d3bc2b8d286d23d267559633c5a1d98657693b9af133e0a90602116e5169"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_d12ceb0e.json",
+      "sha256": "bc682d4e0f39d8632d1dd63f4b5781d273003c77219b1b47209020a42fb60dc1"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_d31cdae3.json",
+      "sha256": "7b73861c116a32faee738178534af3cb582508538191d2db868b046fe804a38a"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_d6585ce8.json",
+      "sha256": "01ee7f7feba06300aaa85fc66213abb163e8ed33709d02ac118feb1c6948c5d3"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_d6585ce9.json",
+      "sha256": "5873e4957b88cf659f888f95f74d9111d0ecae0267eec52652620d1dce3c797d"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_d84a3211.json",
+      "sha256": "491eaa64abdec6a70dd81bef88e40fc804c39e7970e0ccc065ecd720f400423c"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_d9af6064.json",
+      "sha256": "812e39bd6d04b368a921a7bba7c57c91f6a12dd41def99bbaa5df6e866482abd"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_e05b82a6.json",
+      "sha256": "1d53623bdd3a9862e9288e7a97796eb263f5a1576a6f2a6e7003c38653edab51"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_e061b84f.json",
+      "sha256": "5c3210e11cd958519c9e360c866acbe4c39d02509b37ba7e87a1f503db4c06be"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_e061b84g.json",
+      "sha256": "0644365b4480b1326950480b505174c4d404b23f77458215d0a267492e8d746d"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_e072b769.json",
+      "sha256": "0dcafa2937cd4aba7fc02ad81ee16e0cb06d175b3c9f6cf8f1d65105ecc81351"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_e414231e.json",
+      "sha256": "b026612bc61963a312ed26bc86099adf72fd2a1dd35cea98e30faed2a9f3ebc2"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_e414231f.json",
+      "sha256": "b3f789f109f5d9aaa59130f9f3cf4e9cbb707bff4158eb0df80d841cf72cb773"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_ec93e27f.json",
+      "sha256": "24863b86b40968f7cca73b1af1319a5feea6835fa8c88c2ab3e8945ef70d8a9b"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_f2262a51.json",
+      "sha256": "f3348bae3d44ad6870daecdd3963d99d927a7083e721c4c9d14ea6f9abeffaa9"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_f420262c.json",
+      "sha256": "7020cac8b2d1e9630b057b2c2a2cd2867c125223d0677da742bfb9619caae541"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_f420262d.json",
+      "sha256": "417b069159430b987b899f28d5e4f31a07e8c0bb92143c0f3c2d9680575fe334"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_f49edff3.json",
+      "sha256": "5576da41bf585499d0ceabab36502f317c5c89a879c3424f9b5278e78ad4bbbc"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_fa19884c.json",
+      "sha256": "0282c16dc4bf8fbdd3724fcca6dcbc8305d591f70c7359ccba778a22c1d12ba4"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_fa19884d.json",
+      "sha256": "16956a7a5b52432ed2ce7a81ae1c352aa6256c774ba196bb0de84d2eee49cb33"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_fe651585.json",
+      "sha256": "e6e43c5f958c0ca8803639ea4c327ac69c8a2bd07800e4f59f238e5f25d7e3dd"
+    },
+    {
+      "path": "results/full_500/stores_ss/gpt4_fe651585_abs.json",
+      "sha256": "205c4844b05a910c5aefd2040f23f9e4c13f34c7251d5fe9699c7e5652eaf508"
+    },
+    {
+      "path": "paper_a/scripts/audit_summary_inputs_v1.py",
+      "sha256": "506ffa08e7ca2aa21fd92685f31ce56a0b5e9b0f5748d6ab3cd20cdcd011aa49"
+    },
+    {
+      "path": "results/full_500/scripts/build_session_summary.py",
+      "sha256": "c4d81f4d192c1efd1a8c0b7ac8cbf469d47fbe8f312fe81d5f8f91de5d432c59"
+    },
+    {
+      "path": "results/full_500/scripts/qa_ss.py",
+      "sha256": "afd8539cb83006b080e688c97006615ffc1a647dff7d03aaeba82c44bdab204e"
+    }
+  ],
+  "scope": "Counts saved construction omissions, not new API failures. Missing session identities and causes are not inferred from the count metadata. Frozen stores and QA remain unchanged.",
+  "construction_contract": {
+    "input_turn_max_characters": 500,
+    "prompt_token_target": 60,
+    "implemented_max_whitespace_words": 80,
+    "prompt_token_target_is_hard_limit": false
+  }
+}

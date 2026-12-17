@@ -1,0 +1,18 @@
+{
+  "verified_at": "2026-08-13",
+  "method": "arXiv abstract metadata and arXiv-exported BibTeX checked programmatically",
+  "sources": [
+    {"citation_key": "wu2025longmemevalbenchmarkingchatassistants", "arxiv_id": "2410.10813", "abstract_url": "https://export.arxiv.org/api/query?id_list=2410.10813", "bibtex_url": "https://arxiv.org/bibtex/2410.10813"},
+    {"citation_key": "packer2024memgptllmsoperatingsystems", "arxiv_id": "2310.08560", "abstract_url": "https://export.arxiv.org/api/query?id_list=2310.08560", "bibtex_url": "https://arxiv.org/bibtex/2310.08560"},
+    {"citation_key": "xu2025amemagenticmemoryllm", "arxiv_id": "2502.12110", "abstract_url": "https://export.arxiv.org/api/query?id_list=2502.12110", "bibtex_url": "https://arxiv.org/bibtex/2502.12110"},
+    {"citation_key": "chhikara2025mem0buildingproductionreadyai", "arxiv_id": "2504.19413", "abstract_url": "https://export.arxiv.org/api/query?id_list=2504.19413", "bibtex_url": "https://arxiv.org/bibtex/2504.19413"},
+    {"citation_key": "kim2026memrefinellmguidedcompressionlongterm", "arxiv_id": "2606.13177", "abstract_url": "https://export.arxiv.org/api/query?id_list=2606.13177", "bibtex_url": "https://arxiv.org/bibtex/2606.13177"},
+    {"citation_key": "park2023generativeagentsinteractivesimulacra", "arxiv_id": "2304.03442", "abstract_url": "https://export.arxiv.org/api/query?id_list=2304.03442", "bibtex_url": "https://arxiv.org/bibtex/2304.03442"},
+    {"citation_key": "zhong2023memorybankenhancinglargelanguage", "arxiv_id": "2305.10250", "abstract_url": "https://export.arxiv.org/api/query?id_list=2305.10250", "bibtex_url": "https://arxiv.org/bibtex/2305.10250"},
+    {"citation_key": "gutiérrez2025hipporagneurobiologicallyinspiredlongterm", "arxiv_id": "2405.14831", "abstract_url": "https://export.arxiv.org/api/query?id_list=2405.14831", "bibtex_url": "https://arxiv.org/bibtex/2405.14831"},
+    {"citation_key": "lewis2021retrievalaugmentedgenerationknowledgeintensivenlp", "arxiv_id": "2005.11401", "abstract_url": "https://export.arxiv.org/api/query?id_list=2005.11401", "bibtex_url": "https://arxiv.org/bibtex/2005.11401"},
+    {"citation_key": "jiang2024longllmlinguaacceleratingenhancingllms", "arxiv_id": "2310.06839", "abstract_url": "https://export.arxiv.org/api/query?id_list=2310.06839", "bibtex_url": "https://arxiv.org/bibtex/2310.06839"},
+    {"citation_key": "liu2023lostmiddlelanguagemodels", "arxiv_id": "2307.03172", "abstract_url": "https://export.arxiv.org/api/query?id_list=2307.03172", "bibtex_url": "https://arxiv.org/bibtex/2307.03172"},
+    {"citation_key": "maharana2024evaluatinglongtermconversationalmemory", "arxiv_id": "2402.17753", "abstract_url": "https://export.arxiv.org/api/query?id_list=2402.17753", "bibtex_url": "https://arxiv.org/bibtex/2402.17753"}
+  ]
+}
